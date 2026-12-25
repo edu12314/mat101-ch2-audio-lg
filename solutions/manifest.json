@@ -28,7 +28,7 @@
    "trap": "Repeating a $y$ is allowed; repeating an $x$ with two different $y$ is what breaks it.",
    "figure": null,
    "audio": "audio/problem-01.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 29.08,
    "steps": [
     {
      "katex": "\\text{a function: every }x\\text{ has exactly one }y",
@@ -39,19 +39,19 @@
     {
      "katex": "(1,2),(1,3)\\ \\text{: no}",
      "line": "نبص على (a): الـ one عنده two وعنده three. ده مش function.",
-     "start_sec": 0.0,
+     "start_sec": 9.52,
      "duration_sec": 5.48
     },
     {
      "katex": "(2,2),(2,3)\\ \\text{: no}",
      "line": "ونبص على (c): الـ two عنده two وعنده three. برضه مش function.",
-     "start_sec": 0.0,
+     "start_sec": 15.0,
      "duration_sec": 6.04
     },
     {
      "katex": "(1,2),(2,3),(3,4)\\ \\text{: yes}",
      "line": "في (b) كل x ظاهر مرة واحدة: one و two و three، لكل واحد y one. يبقى (b) هو الـ function.",
-     "start_sec": 0.0,
+     "start_sec": 21.04,
      "duration_sec": 8.04
     }
    ]
@@ -82,7 +82,7 @@
    "trap": "$(-2)^{2}=4$ and $-3(-2)=+6$: both signs flip, and one slip changes the answer.",
    "figure": null,
    "audio": "audio/problem-02.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 29.76,
    "steps": [
     {
      "katex": "f(x)=x^{2}-3x+1,\\quad x=-2",
@@ -93,19 +93,19 @@
     {
      "katex": "(-2)^{2}=4",
      "line": "x squared: minus two، الكل squared equals plus four، مش minus four. ده أول trap.",
-     "start_sec": 0.0,
+     "start_sec": 9.08,
      "duration_sec": 6.56
     },
     {
      "katex": "-3(-2)=+6",
      "line": "minus three times minus two equals plus six، لأن negative times negative positive.",
-     "start_sec": 0.0,
+     "start_sec": 15.64,
      "duration_sec": 8.88
     },
     {
      "katex": "f(-2)=4+6+1=11",
      "line": "نجمع: four plus six plus one equals eleven، (a).",
-     "start_sec": 0.0,
+     "start_sec": 24.52,
      "duration_sec": 5.24
     }
    ]
@@ -136,7 +136,7 @@
    "trap": "Using $2x+1$ for $-2$ gives $-3$ and a wrong total: the condition picks the branch, not convenience.",
    "figure": null,
    "audio": "audio/problem-03.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 31.92,
    "steps": [
     {
      "katex": "f(x)=\\begin{cases}x^{2}, & x<0\\\\ 2x+1, & x\\ge 0\\end{cases}",
@@ -147,19 +147,19 @@
     {
      "katex": "f(-2)=(-2)^{2}=4",
      "line": "x equals minus two less than zero، فنستخدم x squared: f of minus two equals four.",
-     "start_sec": 0.0,
+     "start_sec": 9.64,
      "duration_sec": 8.84
     },
     {
      "katex": "f(1)=2(1)+1=3",
      "line": "x equals one greater than or equal to zero، فنستخدم two x plus one: f of one equals three.",
-     "start_sec": 0.0,
+     "start_sec": 18.48,
      "duration_sec": 8.72
     },
     {
      "katex": "f(-2)+f(1)=7",
      "line": "نجمع: four plus three equals seven، (b).",
-     "start_sec": 0.0,
+     "start_sec": 27.2,
      "duration_sec": 4.72
     }
    ]
@@ -190,7 +190,7 @@
    "trap": "Reading the question as 'which is a function' and picking $y=x^{2}$.",
    "figure": null,
    "audio": "audio/problem-04.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 30.32,
    "steps": [
     {
      "katex": "\\text{which relation fails the vertical line test?}",
@@ -201,19 +201,19 @@
     {
      "katex": "x^{2}+y^{2}=4\\;\\Rightarrow\\;y=\\pm\\sqrt{4-x^{2}}",
      "line": "أي equation فيها y squared أو y to an even power، غالباً هتدي two values لـ y لنفس x. والـ circle أسوأ: تعطي two.",
-     "start_sec": 0.0,
+     "start_sec": 7.44,
      "duration_sec": 10.4
     },
     {
      "katex": "x=0:\\ y=2\\ \\text{or}\\ y=-2",
      "line": "يعني عند x equals zero مثلاً، y equals two و y equals minus two. vertical line واحد بيقطع الـ circle مرتين، فمش function.",
-     "start_sec": 0.0,
+     "start_sec": 17.84,
      "duration_sec": 9.92
     },
     {
      "katex": "x^{2}+y^{2}=4\\ \\text{: not a function}",
      "line": "يبقى (d) هو اللي مش function.",
-     "start_sec": 0.0,
+     "start_sec": 27.76,
      "duration_sec": 2.56
     }
    ]
@@ -244,7 +244,7 @@
    "trap": "$2a+2$ comes from forgetting to subtract the $+1$ in $f(a)$.",
    "figure": null,
    "audio": "audio/problem-05.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 35.4,
    "steps": [
     {
      "katex": "f(x)=2x+1",
@@ -255,19 +255,19 @@
     {
      "katex": "f(a+1)=2a+3",
      "line": "f of a plus one equals two times (a plus one) plus one equals two a plus three. خد بالك: نوزّع الـ two على الاتنين.",
-     "start_sec": 0.0,
+     "start_sec": 8.68,
      "duration_sec": 13.04
     },
     {
      "katex": "f(a)=2a+1",
      "line": "f of a equals two a plus one.",
-     "start_sec": 0.0,
+     "start_sec": 21.72,
      "duration_sec": 3.32
     },
     {
      "katex": "f(a+1)-f(a)=2",
      "line": "نطرح: (two a plus three) minus (two a plus one) equals two. الـ a بتتشال، وده اللي بيخلي الـ answer number ثابت، (a).",
-     "start_sec": 0.0,
+     "start_sec": 25.04,
      "duration_sec": 10.36
     }
    ]
@@ -298,7 +298,7 @@
    "trap": "$(x+1)^{2}=x^{2}+2x+1$: squaring a bracket is not squaring each term.",
    "figure": null,
    "audio": "audio/problem-06.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 29.08,
    "steps": [
     {
      "katex": "f(x)=x^{2}+2x",
@@ -309,19 +309,19 @@
     {
      "katex": "f(x+1)=x^{2}+4x+3",
      "line": "نفك: (x plus one) الكل squared plus two times (x plus one)، يعني x squared plus two x plus one plus two x plus two، يعني x squared plus four x plus three.",
-     "start_sec": 0.0,
+     "start_sec": 6.8,
      "duration_sec": 12.08
     },
     {
      "katex": "f(x+1)-f(x)=\\left(x^{2}+4x+3\\right)-\\left(x^{2}+2x\\right)",
      "line": "ونطرح منها f of x، يعني x squared plus two x، فالـ x squared بتتشال.",
-     "start_sec": 0.0,
+     "start_sec": 18.88,
      "duration_sec": 7.28
     },
     {
      "katex": "=2x+3",
      "line": "يفضل two x plus three، (a).",
-     "start_sec": 0.0,
+     "start_sec": 26.16,
      "duration_sec": 2.92
     }
    ]
@@ -352,7 +352,7 @@
    "trap": "$x\\\\neq 2$ comes from reading the sign of the constant, not the solution of $x+2=0$.",
    "figure": null,
    "audio": "audio/problem-07.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 23.84,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{5}{x+2}",
@@ -363,13 +363,13 @@
     {
      "katex": "x+2=0\\;\\Rightarrow\\;x=-2",
      "line": "نساوي الـ denominator بـ zero: x plus two equals zero، يعني x equals minus two. الـ value دي هي الممنوعة.",
-     "start_sec": 0.0,
+     "start_sec": 8.28,
      "duration_sec": 8.64
     },
     {
      "katex": "x\\in\\mathbb{R}\\setminus\\{-2\\}",
      "line": "الـ domain: كل الـ numbers ما عدا minus two، يعني x not equal to minus two، (c).",
-     "start_sec": 0.0,
+     "start_sec": 16.92,
      "duration_sec": 6.92
     }
    ]
@@ -400,7 +400,7 @@
    "trap": "$x\\\\neq 9$ is the trap: $x^{2}=9$ gives two values, not the number 9.",
    "figure": null,
    "audio": "audio/problem-08.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 28.32,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{x}{x^{2}-9}",
@@ -411,13 +411,13 @@
     {
      "katex": "x^{2}-9=0\\;\\Rightarrow\\;x=\\pm 3",
      "line": "x squared minus nine equals zero، يعني x squared equals nine، يعني x equals three أو x equals minus three.",
-     "start_sec": 0.0,
+     "start_sec": 9.52,
      "duration_sec": 10.88
     },
     {
      "katex": "x\\neq\\pm 3",
      "line": "الاتنين ممنوعين، والـ numerator مالوش علاقة. يبقى x not equal to positive or negative three، (d).",
-     "start_sec": 0.0,
+     "start_sec": 20.4,
      "duration_sec": 7.92
     }
    ]
@@ -448,7 +448,7 @@
    "trap": "$x>-7$ excludes the endpoint, but $\\\\sqrt{0}$ is fine, so the bracket is closed.",
    "figure": null,
    "audio": "audio/problem-09.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 23.4,
    "steps": [
     {
      "katex": "f(x)=\\sqrt{x+7}",
@@ -459,13 +459,13 @@
     {
      "katex": "x+7\\ge 0\\;\\Rightarrow\\;x\\ge -7",
      "line": "x plus seven greater than or equal to zero، يعني x greater than or equal to minus seven.",
-     "start_sec": 0.0,
+     "start_sec": 9.72,
      "duration_sec": 7.8
     },
     {
      "katex": "x\\in[-7,\\infty)",
      "line": "الـ interval: from minus seven to infinity، و minus seven داخلة. يعني (c).",
-     "start_sec": 0.0,
+     "start_sec": 17.52,
      "duration_sec": 5.88
     }
    ]
@@ -496,7 +496,7 @@
    "trap": "$x\\\\ge 2$ is the sign-flip trap: with a minus in front of $x$ the direction reverses.",
    "figure": null,
    "audio": "audio/problem-10.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 25.88,
    "steps": [
     {
      "katex": "f(x)=\\sqrt{10-5x}",
@@ -507,19 +507,19 @@
     {
      "katex": "10-5x\\ge 0",
      "line": "ten minus five x greater than or equal to zero.",
-     "start_sec": 0.0,
+     "start_sec": 6.6,
      "duration_sec": 4.56
     },
     {
      "katex": "x\\le 2",
      "line": "ننقل: ten greater than or equal to five x، يعني x less than or equal to two. الاتجاه اتقلب لأننا قسمنا على five بعد ترتيب.",
-     "start_sec": 0.0,
+     "start_sec": 11.16,
      "duration_sec": 12.96
     },
     {
      "katex": "x\\in(-\\infty,2]",
      "line": "يبقى (b).",
-     "start_sec": 0.0,
+     "start_sec": 24.12,
      "duration_sec": 1.76
     }
    ]
@@ -550,7 +550,7 @@
    "trap": "$[-5,5]$ is the trap: inside the roots the expression is negative, and a negative under a square root is not allowed.",
    "figure": null,
    "audio": "audio/problem-11.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 31.2,
    "steps": [
     {
      "katex": "f(x)=\\sqrt{x^{2}-25}",
@@ -561,19 +561,19 @@
     {
      "katex": "(x-5)(x+5)\\ge 0",
      "line": "نفك: (x minus five)(x plus five) greater than or equal to zero. الـ roots: five و minus five.",
-     "start_sec": 0.0,
+     "start_sec": 7.2,
      "duration_sec": 8.8
     },
     {
      "katex": "x\\le -5\\ \\text{or}\\ x\\ge 5",
      "line": "الشكل U positive برّه الـ roots، يعني خارج الـ interval بينهم، مش جواه. ده عكس اللي بيحصل في inequality less than.",
-     "start_sec": 0.0,
+     "start_sec": 16.0,
      "duration_sec": 8.68
     },
     {
      "katex": "x\\in(-\\infty,-5]\\cup[5,\\infty)",
      "line": "بالـ interval: from minus infinity to minus five، و from five to infinity، (b).",
-     "start_sec": 0.0,
+     "start_sec": 24.68,
      "duration_sec": 6.52
     }
    ]
@@ -604,7 +604,7 @@
    "trap": "$x\\\\ge 4$ keeps the endpoint, but there the denominator is zero.",
    "figure": null,
    "audio": "audio/problem-12.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 26.04,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{1}{\\sqrt{x-4}}",
@@ -615,19 +615,19 @@
     {
      "katex": "x-4\\ge 0",
      "line": "شرط الـ root: x minus four greater than or equal to zero.",
-     "start_sec": 0.0,
+     "start_sec": 7.0,
      "duration_sec": 4.88
     },
     {
      "katex": "x-4>0\\;\\Rightarrow\\;x>4",
      "line": "وشرط الـ denominator: الـ root نفسه ممنوع equals zero، فنشيل حالة الـ equals. يبقى x minus four greater than zero تمامًا.",
-     "start_sec": 0.0,
+     "start_sec": 11.88,
      "duration_sec": 9.24
     },
     {
      "katex": "x\\in(4,\\infty)",
      "line": "الـ interval open من الشمال: (four, infinity)، (c).",
-     "start_sec": 0.0,
+     "start_sec": 21.12,
      "duration_sec": 4.92
     }
    ]
@@ -658,7 +658,7 @@
    "trap": "$x>6$ forgets to divide by 2; $x\\\\ge 3$ wrongly includes the endpoint, where $\\\\ln 0$ is undefined.",
    "figure": null,
    "audio": "audio/problem-13.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 24.84,
    "steps": [
     {
      "katex": "f(x)=\\ln(2x-6)",
@@ -669,19 +669,19 @@
     {
      "katex": "2x-6>0",
      "line": "two x minus six greater than zero، مش greater than or equal to.",
-     "start_sec": 0.0,
+     "start_sec": 8.52,
      "duration_sec": 5.84
     },
     {
      "katex": "x>3",
      "line": "two x greater than six، يعني x greater than three.",
-     "start_sec": 0.0,
+     "start_sec": 14.36,
      "duration_sec": 4.84
     },
     {
      "katex": "x\\in(3,\\infty)",
      "line": "يبقى (c). اللي هيختار x greater than six يبقى قسم على two متأخر.",
-     "start_sec": 0.0,
+     "start_sec": 19.2,
      "duration_sec": 5.64
     }
    ]
@@ -712,7 +712,7 @@
    "trap": "$(2,6)$ opens the ends for no reason: both endpoints make one root zero, which is allowed.",
    "figure": null,
    "audio": "audio/problem-14.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 29.4,
    "steps": [
     {
      "katex": "f(x)=\\sqrt{x-2}+\\sqrt{6-x}",
@@ -723,19 +723,19 @@
     {
      "katex": "x\\ge 2",
      "line": "الأول: x minus two greater than or equal to zero، يعني x greater than or equal to two.",
-     "start_sec": 0.0,
+     "start_sec": 6.88,
      "duration_sec": 6.92
     },
     {
      "katex": "x\\le 6",
      "line": "التاني: six minus x greater than or equal to zero، يعني x less than or equal to six.",
-     "start_sec": 0.0,
+     "start_sec": 13.8,
      "duration_sec": 7.8
     },
     {
      "katex": "x\\in[2,6]",
      "line": "الـ intersection: from two to six، والطرفين داخلين لأن الشرطين بيساووا zero مسموح، (d).",
-     "start_sec": 0.0,
+     "start_sec": 21.6,
      "duration_sec": 7.8
     }
    ]
@@ -766,7 +766,7 @@
    "trap": "$(1,\\\\infty)$ drops the vertex: $f(0)=1$ is reached, so 1 is in the range.",
    "figure": null,
    "audio": "audio/problem-15.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 28.76,
    "steps": [
     {
      "katex": "f(x)=x^{2}+1",
@@ -777,19 +777,19 @@
     {
      "katex": "x^{2}\\ge 0",
      "line": "x squared دايمًا greater than or equal to zero، مهما كان x.",
-     "start_sec": 0.0,
+     "start_sec": 9.12,
      "duration_sec": 4.76
     },
     {
      "katex": "x^{2}+1\\ge 1",
      "line": "نضيف one للطرفين: x squared plus one greater than or equal to one.",
-     "start_sec": 0.0,
+     "start_sec": 13.88,
      "duration_sec": 6.08
     },
     {
      "katex": "[1,\\infty)",
      "line": "والـ value one بتتحقق عند x equals zero، فالـ function بتوصلها. الـ range: from one to infinity، (a).",
-     "start_sec": 0.0,
+     "start_sec": 19.96,
      "duration_sec": 8.8
     }
    ]
@@ -820,7 +820,7 @@
    "trap": "Answering $\\\\mathbb{R}$: zero is the one value the function never takes.",
    "figure": null,
    "audio": "audio/problem-16.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 27.6,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{1}{x}",
@@ -831,19 +831,19 @@
     {
      "katex": "y=\\dfrac{1}{x}\\;\\Rightarrow\\;x=\\dfrac{1}{y}",
      "line": "خد أي y مش zero، وحل: x equals one over y. فيه دايمًا x بيديها.",
-     "start_sec": 0.0,
+     "start_sec": 9.4,
      "duration_sec": 7.04
     },
     {
      "katex": "y\\neq 0",
      "line": "لكن y equals zero مستحيل، لأن fraction بسطه one مش بيوصل zero أبدًا.",
-     "start_sec": 0.0,
+     "start_sec": 16.44,
      "duration_sec": 6.84
     },
     {
      "katex": "(-\\infty,0)\\cup(0,\\infty)",
      "line": "يبقى الـ range كل الـ numbers ما عدا zero، (c).",
-     "start_sec": 0.0,
+     "start_sec": 23.28,
      "duration_sec": 4.32
     }
    ]
@@ -874,7 +874,7 @@
    "trap": "$[3,\\\\infty)$ is the domain, not the range: the question asked what $y$ can be.",
    "figure": null,
    "audio": "audio/problem-17.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 27.52,
    "steps": [
     {
      "katex": "f(x)=\\sqrt{x-3}",
@@ -885,19 +885,19 @@
     {
      "katex": "\\sqrt{x-3}\\ge 0",
      "line": "الـ square root ناتجه دايمًا greater than or equal to zero، مهما كان اللي جواه.",
-     "start_sec": 0.0,
+     "start_sec": 8.4,
      "duration_sec": 5.52
     },
     {
      "katex": "y\\ge 0",
      "line": "وهل بيوصل كل الـ positive values؟ أيوه: عايز y equals five، خد x equals twenty eight. فأي positive value متاحة.",
-     "start_sec": 0.0,
+     "start_sec": 13.92,
      "duration_sec": 10.0
     },
     {
      "katex": "[0,\\infty)",
      "line": "يبقى الـ range from zero to infinity، (a).",
-     "start_sec": 0.0,
+     "start_sec": 23.92,
      "duration_sec": 3.6
     }
    ]
@@ -928,7 +928,7 @@
    "trap": "$[2,\\\\infty)$ uses the vertex's $x$ instead of its $y$.",
    "figure": null,
    "audio": "audio/problem-18.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 24.24,
    "steps": [
     {
      "katex": "f(x)=|x-2|+1",
@@ -939,19 +939,19 @@
     {
      "katex": "|x-2|\\ge 0",
      "line": "الـ absolute value دايمًا greater than or equal to zero، وأصغر value ليها zero عند x equals two.",
-     "start_sec": 0.0,
+     "start_sec": 6.96,
      "duration_sec": 7.76
     },
     {
      "katex": "f(2)=1",
      "line": "نضيف one: أصغر value للـ function one، وبتتحقق عند x equals two.",
-     "start_sec": 0.0,
+     "start_sec": 14.72,
      "duration_sec": 6.0
     },
     {
      "katex": "[1,\\infty)",
      "line": "الـ range: from one to infinity، (c).",
-     "start_sec": 0.0,
+     "start_sec": 20.72,
      "duration_sec": 3.52
     }
    ]
@@ -982,7 +982,7 @@
    "trap": "$25$ comes from computing $g(f(3))$: the inner function is the one next to the number.",
    "figure": null,
    "audio": "audio/problem-19.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 29.0,
    "steps": [
     {
      "katex": "(f\\circ g)(3)=f\\left(g(3)\\right)",
@@ -993,19 +993,19 @@
     {
      "katex": "g(3)=9",
      "line": "نجيب g of three الأول: three squared equals nine.",
-     "start_sec": 0.0,
+     "start_sec": 10.52,
      "duration_sec": 5.24
     },
     {
      "katex": "f(9)=11",
      "line": "بعدين نحط الـ nine في f: nine plus two equals eleven.",
-     "start_sec": 0.0,
+     "start_sec": 15.76,
      "duration_sec": 5.68
     },
     {
      "katex": "(f\\circ g)(3)=11",
      "line": "يبقى eleven، (c). لو بدأت بـ f هتجيب twenty five، وده الترتيب المقلوب.",
-     "start_sec": 0.0,
+     "start_sec": 21.44,
      "duration_sec": 7.56
     }
    ]
@@ -1036,7 +1036,7 @@
    "trap": "$4x^{2}-1$ comes from squaring the outer function instead of substituting into it.",
    "figure": null,
    "audio": "audio/problem-20.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 24.8,
    "steps": [
     {
      "katex": "(f\\circ g)(x)=f\\left(g(x)\\right)",
@@ -1047,19 +1047,19 @@
     {
      "katex": "=2\\left(x^{2}-1\\right)+1",
      "line": "f عندها two x plus one، فنكتب two times (x squared minus one) plus one.",
-     "start_sec": 0.0,
+     "start_sec": 7.44,
      "duration_sec": 7.64
     },
     {
      "katex": "=2x^{2}-1",
      "line": "نوزّع: two x squared minus two plus one equals two x squared minus one.",
-     "start_sec": 0.0,
+     "start_sec": 15.08,
      "duration_sec": 8.44
     },
     {
      "katex": "=2x^{2}-1",
      "line": "يبقى (d).",
-     "start_sec": 0.0,
+     "start_sec": 23.52,
      "duration_sec": 1.28
     }
    ]
@@ -1090,7 +1090,7 @@
    "trap": "$x\\\\ge 0$ is the domain of $f$ alone; inside a composition you test the inner output.",
    "figure": null,
    "audio": "audio/problem-21.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 25.4,
    "steps": [
     {
      "katex": "(f\\circ g)(x)=\\sqrt{x-4}",
@@ -1101,19 +1101,19 @@
     {
      "katex": "x-4\\ge 0",
      "line": "الشرط: x minus four greater than or equal to zero.",
-     "start_sec": 0.0,
+     "start_sec": 6.64,
      "duration_sec": 4.32
     },
     {
      "katex": "x\\ge 4",
      "line": "يبقى x greater than or equal to four. الـ condition جاي من g of x اللي دخل جوه الـ root، مش من x نفسه.",
-     "start_sec": 0.0,
+     "start_sec": 10.96,
      "duration_sec": 7.92
     },
     {
      "katex": "x\\in[4,\\infty)",
      "line": "يعني (a). اللي هيختار x greater than or equal to zero يبقى باصص على f لوحدها.",
-     "start_sec": 0.0,
+     "start_sec": 18.88,
      "duration_sec": 6.52
     }
    ]
@@ -1144,7 +1144,7 @@
    "trap": "$\\\\frac{1}{x+3}$ adds 3 inside the denominator: substituting into $g$ keeps it outside.",
    "figure": null,
    "audio": "audio/problem-22.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 20.52,
    "steps": [
     {
      "katex": "(g\\circ f)(x)=g\\left(f(x)\\right)",
@@ -1155,19 +1155,19 @@
     {
      "katex": "=g\\left(\\dfrac{1}{x}\\right)=\\dfrac{1}{x}+3",
      "line": "نحط one over x مكان الـ x في g: (one over x) plus three.",
-     "start_sec": 0.0,
+     "start_sec": 7.12,
      "duration_sec": 5.88
     },
     {
      "katex": "=\\dfrac{1}{x}+3",
      "line": "الـ three بتتضاف بره الـ fraction، مش جوه الـ denominator. ده اللي بيفرق بين (a) و (b).",
-     "start_sec": 0.0,
+     "start_sec": 13.0,
      "duration_sec": 6.24
     },
     {
      "katex": "=\\dfrac{1}{x}+3",
      "line": "يبقى (b).",
-     "start_sec": 0.0,
+     "start_sec": 19.24,
      "duration_sec": 1.28
     }
    ]
@@ -1198,7 +1198,7 @@
    "trap": "$|x|$ is the answer for $g\\\\circ f$, not $f\\\\circ g$: order decides.",
    "figure": null,
    "audio": "audio/problem-23.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 31.6,
    "steps": [
     {
      "katex": "(f\\circ g)(x)=\\left(\\sqrt{x}\\right)^{2}",
@@ -1209,19 +1209,19 @@
     {
      "katex": "=x,\\quad x\\ge 0",
      "line": "الـ root جوه، والـ squaring بره، فبيرجع x. لكن الـ root نفسه مش معرّف غير لما x greater than or equal to zero.",
-     "start_sec": 0.0,
+     "start_sec": 6.24,
      "duration_sec": 9.04
     },
     {
      "katex": "(g\\circ f)(x)=\\sqrt{x^{2}}=|x|",
      "line": "لو كان العكس، g of f of x equals root of x squared، والنتيجة absolute x مش x، لأن الـ squaring بيمسح الـ sign قبل الـ root.",
-     "start_sec": 0.0,
+     "start_sec": 15.28,
      "duration_sec": 13.16
     },
     {
      "katex": "=x,\\ x\\ge 0",
      "line": "يبقى (d). وده الفرق اللي بيسألوا عليه.",
-     "start_sec": 0.0,
+     "start_sec": 28.44,
      "duration_sec": 3.16
     }
    ]
@@ -1252,7 +1252,7 @@
    "trap": "$\\\\frac{3x-2}{3}$ comes from substituting into the wrong place: the whole $g$ replaces $x$.",
    "figure": null,
    "audio": "audio/problem-24.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 23.0,
    "steps": [
     {
      "katex": "f(x)=3x-2,\\quad g(x)=\\dfrac{x+2}{3}",
@@ -1263,19 +1263,19 @@
     {
      "katex": "(f\\circ g)(x)=3\\cdot\\dfrac{x+2}{3}-2",
      "line": "نحط g جوه f: three times ((x plus two) over three) minus two.",
-     "start_sec": 0.0,
+     "start_sec": 6.48,
      "duration_sec": 6.56
     },
     {
      "katex": "=x+2-2",
      "line": "الـ three بتتشال مع الـ division على three: يفضل x plus two minus two.",
-     "start_sec": 0.0,
+     "start_sec": 13.04,
      "duration_sec": 5.32
     },
     {
      "katex": "=x",
      "line": "equals x، (d). وده معناه إن f و g inverse لبعض.",
-     "start_sec": 0.0,
+     "start_sec": 18.36,
      "duration_sec": 4.64
     }
    ]
@@ -1306,7 +1306,7 @@
    "trap": "Reading $(fg)$ as composition: no circle means multiply.",
    "figure": null,
    "audio": "audio/problem-25.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 18.32,
    "steps": [
     {
      "katex": "(fg)(x)=f(x)\\cdot g(x)",
@@ -1317,19 +1317,19 @@
     {
      "katex": "=(x+1)(x-1)",
      "line": "نضرب: (x plus one)(x minus one).",
-     "start_sec": 0.0,
+     "start_sec": 8.52,
      "duration_sec": 3.92
     },
     {
      "katex": "=x^{2}-1",
      "line": "difference of two squares: x squared minus one.",
-     "start_sec": 0.0,
+     "start_sec": 12.44,
      "duration_sec": 4.32
     },
     {
      "katex": "=x^{2}-1",
      "line": "يبقى (a).",
-     "start_sec": 0.0,
+     "start_sec": 16.76,
      "duration_sec": 1.56
     }
    ]
@@ -1360,7 +1360,7 @@
    "trap": "$x\\\\neq 0$ confuses a zero numerator with a zero denominator.",
    "figure": null,
    "audio": "audio/problem-26.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 27.88,
    "steps": [
     {
      "katex": "\\left(\\dfrac{f}{g}\\right)(x)=\\dfrac{2x}{x+3}",
@@ -1371,19 +1371,19 @@
     {
      "katex": "x+3\\neq 0",
      "line": "شرط الـ denominator: x plus three not equal to zero.",
-     "start_sec": 0.0,
+     "start_sec": 12.12,
      "duration_sec": 4.28
     },
     {
      "katex": "x\\neq -3",
      "line": "x not equal to minus three. الـ two x فوق مالوش شرط خالص، حتى لو x equals zero الـ fraction قيمته zero وده مسموح.",
-     "start_sec": 0.0,
+     "start_sec": 16.4,
      "duration_sec": 10.24
     },
     {
      "katex": "x\\neq -3",
      "line": "يبقى (a).",
-     "start_sec": 0.0,
+     "start_sec": 26.64,
      "duration_sec": 1.24
     }
    ]
@@ -1414,7 +1414,7 @@
    "trap": "$\\\\frac1x-2$ is the function itself rearranged, not the inverse; and $f^{-1}\\\\neq\\\\frac{1}{f}$.",
    "figure": null,
    "audio": "audio/problem-27.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 33.84,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{1}{x}+2",
@@ -1425,19 +1425,19 @@
     {
      "katex": "y=\\dfrac{1}{x}+2",
      "line": "الـ route الثابت: نحط y equals f of x، وبعدين نعزل x.",
-     "start_sec": 0.0,
+     "start_sec": 9.32,
      "duration_sec": 6.0
     },
     {
      "katex": "y-2=\\dfrac{1}{x}\\;\\Rightarrow\\;x=\\dfrac{1}{y-2}",
      "line": "نطرح two: y minus two equals one over x، نقلب: x equals one over (y minus two).",
-     "start_sec": 0.0,
+     "start_sec": 15.32,
      "duration_sec": 9.88
     },
     {
      "katex": "f^{-1}(x)=\\dfrac{1}{x-2}",
      "line": "نبدّل الاسم: f inverse of x equals one over (x minus two)، (a).",
-     "start_sec": 0.0,
+     "start_sec": 25.2,
      "duration_sec": 8.64
     }
    ]
@@ -1468,7 +1468,7 @@
    "trap": "(a) is the Model A answer. Copying it is exactly what this question is testing.",
    "figure": null,
    "audio": "audio/problem-28.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 31.96,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{1}{x}-2",
@@ -1479,19 +1479,19 @@
     {
      "katex": "y+2=\\dfrac{1}{x}",
      "line": "y equals one over x minus two، نضيف two: y plus two equals one over x.",
-     "start_sec": 0.0,
+     "start_sec": 6.4,
      "duration_sec": 7.8
     },
     {
      "katex": "f^{-1}(x)=\\dfrac{1}{x+2}",
      "line": "نقلب: x equals one over (y plus two)، يبقى f inverse of x equals one over (x plus two).",
-     "start_sec": 0.0,
+     "start_sec": 14.2,
      "duration_sec": 10.0
     },
     {
      "katex": "\\dfrac{1}{x+2}\\notin\\{a,b,c\\}",
      "line": "الشكل ده مش موجود في الاختيارات، يبقى (d) None of these. لو اخترت (a) يبقى نسخت إجابة الموديل A.",
-     "start_sec": 0.0,
+     "start_sec": 24.2,
      "duration_sec": 7.76
     }
    ]
@@ -1522,7 +1522,7 @@
    "trap": "$\\\\frac{x-5}{3}$ keeps the original minus instead of undoing it.",
    "figure": null,
    "audio": "audio/problem-29.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 35.84,
    "steps": [
     {
      "katex": "f(x)=3x-5",
@@ -1533,19 +1533,19 @@
     {
      "katex": "y+5=3x",
      "line": "y equals three x minus five، نضيف five: y plus five equals three x.",
-     "start_sec": 0.0,
+     "start_sec": 8.48,
      "duration_sec": 8.28
     },
     {
      "katex": "f^{-1}(x)=\\dfrac{x+5}{3}",
      "line": "نقسم على three: x equals (y plus five) over three، يبقى f inverse of x equals (x plus five) over three.",
-     "start_sec": 0.0,
+     "start_sec": 16.76,
      "duration_sec": 9.4
     },
     {
      "katex": "f\\left(f^{-1}(x)\\right)=x",
      "line": "نتأكد بسرعة: f of f inverse of x equals three times ((x plus five) over three) minus five equals x. مظبوط، (b).",
-     "start_sec": 0.0,
+     "start_sec": 26.16,
      "duration_sec": 9.68
     }
    ]
@@ -1576,7 +1576,7 @@
    "trap": "$\\\\frac{3}{x+2}$ flips the sign of the 2 as well: only the $x$ gets inverted, the constant comes after.",
    "figure": null,
    "audio": "audio/problem-30.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 33.84,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{3}{x-2}",
@@ -1587,19 +1587,19 @@
     {
      "katex": "y(x-2)=3",
      "line": "y equals three over (x minus two). نضرب في (x minus two): y times (x minus two) equals three.",
-     "start_sec": 0.0,
+     "start_sec": 8.2,
      "duration_sec": 9.92
     },
     {
      "katex": "x=\\dfrac{3}{y}+2",
      "line": "نقسم على y: x minus two equals three over y، ونضيف two: x equals three over y plus two.",
-     "start_sec": 0.0,
+     "start_sec": 18.12,
      "duration_sec": 9.32
     },
     {
      "katex": "f^{-1}(x)=\\dfrac{3}{x}+2",
      "line": "يبقى f inverse of x equals three over x plus two، (d).",
-     "start_sec": 0.0,
+     "start_sec": 27.44,
      "duration_sec": 6.4
     }
    ]
@@ -1630,7 +1630,7 @@
    "trap": "$\\\\frac{x}{x-1}$ has the wrong sign: after collecting, the bracket is $1-y$, not $y-1$.",
    "figure": null,
    "audio": "audio/problem-31.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 43.36,
    "steps": [
     {
      "katex": "f(x)=\\dfrac{x}{x+1}",
@@ -1641,19 +1641,19 @@
     {
      "katex": "y(x+1)=x",
      "line": "y equals x over (x plus one)، نضرب: y times (x plus one) equals x.",
-     "start_sec": 0.0,
+     "start_sec": 8.36,
      "duration_sec": 8.44
     },
     {
      "katex": "yx+y=x\\;\\Rightarrow\\;x(1-y)=y",
      "line": "نفك: y x plus y equals x، ونجمّع الـ x في ناحية: y equals x minus y x equals x times (one minus y).",
-     "start_sec": 0.0,
+     "start_sec": 16.8,
      "duration_sec": 13.04
     },
     {
      "katex": "f^{-1}(x)=\\dfrac{x}{1-x}",
      "line": "نقسم على (one minus y): x equals y over (one minus y)، يبقى f inverse of x equals x over (one minus x)، (c).",
-     "start_sec": 0.0,
+     "start_sec": 29.84,
      "duration_sec": 13.52
     }
    ]
@@ -1684,7 +1684,7 @@
    "trap": "Dropping $x\\\\ge 0$ makes the inverse fail the test: the original only produced non-negative outputs.",
    "figure": null,
    "audio": "audio/problem-32.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 32.36,
    "steps": [
     {
      "katex": "f(x)=\\sqrt{x-3}",
@@ -1695,19 +1695,19 @@
     {
      "katex": "y^{2}=x-3",
      "line": "y equals root of (x minus three). نربع الطرفين: y squared equals x minus three.",
-     "start_sec": 0.0,
+     "start_sec": 5.56,
      "duration_sec": 7.76
     },
     {
      "katex": "x=y^{2}+3",
      "line": "نضيف three: x equals y squared plus three، يبقى f inverse of x equals x squared plus three.",
-     "start_sec": 0.0,
+     "start_sec": 13.32,
      "duration_sec": 9.64
     },
     {
      "katex": "f^{-1}(x)=x^{2}+3,\\quad x\\ge 0",
      "line": "والشرط: الـ y في الأصل كان root، يعني positive، فـ f inverse معرّفة لـ x greater than or equal to zero، (a).",
-     "start_sec": 0.0,
+     "start_sec": 22.96,
      "duration_sec": 9.4
     }
    ]
@@ -1738,7 +1738,7 @@
    "trap": "Choosing $a=b=0$ is sufficient but not necessary: $b\\\\sin x$ is odd for every $b$, so $b$ is free.",
    "figure": null,
    "audio": "audio/problem-33.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 47.44,
    "steps": [
     {
      "katex": "f(-x)=-f(x)\\ \\text{for all }x",
@@ -1749,25 +1749,25 @@
     {
      "katex": "f(-x)=-x^{3}+ax^{2}-b\\sin x",
      "line": "نحسب f of minus x: كل x تتحول minus x، والـ sin بتبقى minus sin. الـ x squared بس هي اللي تفضل زي ما هي.",
-     "start_sec": 0.0,
+     "start_sec": 12.16,
      "duration_sec": 10.48
     },
     {
      "katex": "-f(x)=-x^{3}-ax^{2}-b\\sin x",
      "line": "ونحسب minus f of x للمقارنة.",
-     "start_sec": 0.0,
+     "start_sec": 22.64,
      "duration_sec": 3.52
     },
     {
      "katex": "ax^{2}=-ax^{2}\\;\\Rightarrow\\;a=0",
      "line": "نقارن: الـ cubic term والـ sin متطابقين. يفضل a times x squared equals minus a times x squared، وده مينفعش غير لو a equals zero. أما b فأي value، لأن b sin x odd أصلًا.",
-     "start_sec": 0.0,
+     "start_sec": 26.16,
      "duration_sec": 15.88
     },
     {
      "katex": "a=0,\\ b\\in\\mathbb{R}",
      "line": "يبقى a equals zero و b أي real number، (c).",
-     "start_sec": 0.0,
+     "start_sec": 42.04,
      "duration_sec": 5.4
     }
    ]
@@ -1798,7 +1798,7 @@
    "trap": "$a=b=0$ again: it works, but the question asks for the condition, and $b$ is free.",
    "figure": null,
    "audio": "audio/problem-34.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 23.72,
    "steps": [
     {
      "katex": "f(x)=x^{3}+ax^{2}+bx",
@@ -1809,19 +1809,19 @@
     {
      "katex": "x^{3},\\ bx\\ \\text{odd};\\quad ax^{2}\\ \\text{even}",
      "line": "x cubed و b x: الاتنين odd. a x squared: even، لأن minus في minus positive.",
-     "start_sec": 0.0,
+     "start_sec": 6.84,
      "duration_sec": 7.48
     },
     {
      "katex": "a=0",
      "line": "عشان الـ function تبقى odd، الحد الـ even لازم يختفي: a equals zero. و b مالهاش شرط.",
-     "start_sec": 0.0,
+     "start_sec": 14.32,
      "duration_sec": 7.68
     },
     {
      "katex": "a=0,\\ b\\in\\mathbb{R}",
      "line": "يبقى (d).",
-     "start_sec": 0.0,
+     "start_sec": 22.0,
      "duration_sec": 1.72
     }
    ]
@@ -1852,7 +1852,7 @@
    "trap": "Swapping the two: $\\\\cos$ is the even one, so it is $b$ that must vanish.",
    "figure": null,
    "audio": "audio/problem-35.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 25.36,
    "steps": [
     {
      "katex": "f(x)=a\\sin x+b\\cos x",
@@ -1863,19 +1863,19 @@
     {
      "katex": "\\sin(-x)=-\\sin x,\\quad \\cos(-x)=\\cos x",
      "line": "sin of minus x equals minus sin x، يبقى sin function odd. و cos of minus x equals cos x، يبقى cos function even.",
-     "start_sec": 0.0,
+     "start_sec": 6.4,
      "duration_sec": 11.8
     },
     {
      "katex": "b=0",
      "line": "عشان f تبقى odd، لازم جزء الـ cos يختفي: b equals zero. والـ a حر.",
-     "start_sec": 0.0,
+     "start_sec": 18.2,
      "duration_sec": 5.96
     },
     {
      "katex": "b=0,\\ a\\in\\mathbb{R}",
      "line": "يبقى (b).",
-     "start_sec": 0.0,
+     "start_sec": 24.16,
      "duration_sec": 1.2
     }
    ]
@@ -1906,7 +1906,7 @@
    "trap": "$c=0$ is about the $x$ term; the constant is what breaks oddness.",
    "figure": null,
    "audio": "audio/problem-36.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 31.68,
    "steps": [
     {
      "katex": "f(x)=ax^{5}+bx^{3}+cx+d",
@@ -1917,19 +1917,19 @@
     {
      "katex": "f(-x)=-ax^{5}-bx^{3}-cx+d",
      "line": "الحدود اللي فيها x to an odd power كلها odd. الـ constant d مش بيتغير خالص: f of minus x فيه d، و minus f of x فيها minus d.",
-     "start_sec": 0.0,
+     "start_sec": 9.0,
      "duration_sec": 13.72
     },
     {
      "katex": "d=0",
      "line": "عشان يتساووا، لازم d equals minus d، يعني d equals zero. والمعاملات التانية حرة.",
-     "start_sec": 0.0,
+     "start_sec": 22.72,
      "duration_sec": 7.32
     },
     {
      "katex": "d=0",
      "line": "يبقى (a).",
-     "start_sec": 0.0,
+     "start_sec": 30.04,
      "duration_sec": 1.64
     }
    ]
@@ -1960,7 +1960,7 @@
    "trap": "Killing only $a$ leaves $b|x|$, which is even and keeps the function non-odd.",
    "figure": null,
    "audio": "audio/problem-37.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 20.64,
    "steps": [
     {
      "katex": "f(x)=x^{3}+ax^{2}+b|x|",
@@ -1971,19 +1971,19 @@
     {
      "katex": "|{-x}|=|x|",
      "line": "x squared even. و absolute x كمان even، لأن minus x جواها بتطلع نفس الـ value.",
-     "start_sec": 0.0,
+     "start_sec": 7.68,
      "duration_sec": 6.16
     },
     {
      "katex": "a=0\\ \\text{and}\\ b=0",
      "line": "فالاتنين لازم يختفوا مع بعض: a equals zero و b equals zero. مش واحد بس.",
-     "start_sec": 0.0,
+     "start_sec": 13.84,
      "duration_sec": 5.8
     },
     {
      "katex": "a=b=0",
      "line": "يبقى (c).",
-     "start_sec": 0.0,
+     "start_sec": 19.64,
      "duration_sec": 1.0
     }
    ]
@@ -2014,7 +2014,7 @@
    "trap": "$x+1$ looks harmless but the constant makes it neither even nor odd.",
    "figure": null,
    "audio": "audio/problem-38.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 31.28,
    "steps": [
     {
      "katex": "f(-x)\\ \\text{vs}\\ f(x)",
@@ -2025,19 +2025,19 @@
     {
      "katex": "(-x)^{4}+(-x)^{2}=x^{4}+x^{2}",
      "line": "x to the fourth و x squared: الاتنين even power، فالـ sign بتتشال. f of minus x equals f of x، يبقى even.",
-     "start_sec": 0.0,
+     "start_sec": 8.24,
      "duration_sec": 8.88
     },
     {
      "katex": "x^{3}+x\\ \\text{odd},\\quad \\sin x\\ \\text{odd}",
      "line": "x cubed plus x: الاتنين odd power، فالـ sign بتتقلب، يبقى odd. و x plus one فيها constant، فمش even ومش odd. و sin كمان odd.",
-     "start_sec": 0.0,
+     "start_sec": 17.12,
      "duration_sec": 12.48
     },
     {
      "katex": "f(x)=x^{4}+x^{2}\\ \\text{: even}",
      "line": "يبقى (d).",
-     "start_sec": 0.0,
+     "start_sec": 29.6,
      "duration_sec": 1.68
     }
    ]
@@ -2071,7 +2071,7 @@
     "caption": "V-shaped graph, vertex at (3,1), opening upward, arms of slope 1"
    },
    "audio": "audio/problem-39.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 39.32,
    "steps": [
     {
      "katex": "\\text{vertex of }f",
@@ -2082,19 +2082,19 @@
     {
      "katex": "(3,1),\\ \\text{opening up}",
      "line": "الـ vertex عند (three, one)، والـ V بيفتح لفوق. الـ vertex معناها: x اللي جواها equals zero عند three، و y عند one.",
-     "start_sec": 0.0,
+     "start_sec": 8.08,
      "duration_sec": 10.92
     },
     {
      "katex": "f(x)=|x-3|+1",
      "line": "الـ horizontal shift three لليمين يبقى جوه الـ absolute value: x minus three. والـ vertical shift one لفوق يبقى بره: plus one.",
-     "start_sec": 0.0,
+     "start_sec": 19.0,
      "duration_sec": 9.72
     },
     {
      "katex": "f(4)=|4-3|+1=2",
      "line": "نتأكد من الـ slope: من (three, one) لـ (four, two) الـ slope one، وده متوافق مع معامل one قدام الـ absolute value، (b).",
-     "start_sec": 0.0,
+     "start_sec": 28.72,
      "duration_sec": 10.6
     }
    ]
@@ -2128,7 +2128,7 @@
     "caption": "inverted V, vertex at (-2,4), opening downward, arms of slope -1"
    },
    "audio": "audio/problem-40.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 29.76,
    "steps": [
     {
      "katex": "\\text{vertex, opening down}",
@@ -2139,19 +2139,19 @@
     {
      "katex": "(-2,4)",
      "line": "الـ vertex عند (minus two, four). يعني جوه الـ absolute value: x plus two، وبره: plus four.",
-     "start_sec": 0.0,
+     "start_sec": 7.32,
      "duration_sec": 7.36
     },
     {
      "katex": "f(x)=-|x+2|+4",
      "line": "نجمع: minus absolute (x plus two) plus four.",
-     "start_sec": 0.0,
+     "start_sec": 14.68,
      "duration_sec": 4.64
     },
     {
      "katex": "f(0)=-|0+2|+4=2",
      "line": "نتأكد: عند x equals zero، f equals minus two plus four equals two، والـ figure بتوضح الـ point (zero, two) على الجناح، (c).",
-     "start_sec": 0.0,
+     "start_sec": 19.32,
      "duration_sec": 10.44
     }
    ]
@@ -2185,7 +2185,7 @@
     "caption": "parabola opening upward, vertex at (1,-4), crossing the x-axis at -1 and 3"
    },
    "audio": "audio/problem-41.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 42.8,
    "steps": [
     {
      "katex": "f(x)=a(x-h)^{2}+k",
@@ -2196,19 +2196,19 @@
     {
      "katex": "f(x)=a(x-1)^{2}-4",
      "line": "الـ vertex عند (one, minus four): يبقى h equals one و k equals minus four.",
-     "start_sec": 0.0,
+     "start_sec": 8.64,
      "duration_sec": 7.28
     },
     {
      "katex": "a=1",
      "line": "الـ parabola بيفتح لفوق، فـ a positive. والـ roots عند minus one و three، فـ a equals one (المسافة بين الـ vertex والـ root two، والارتفاع four، يعني a equals four over four equals one).",
-     "start_sec": 0.0,
+     "start_sec": 15.92,
      "duration_sec": 16.76
     },
     {
      "katex": "f(3)=0",
      "line": "يبقى f of x equals (x minus one) الكل squared minus four، (d). ونتأكد: عند x equals three الناتج zero.",
-     "start_sec": 0.0,
+     "start_sec": 32.68,
      "duration_sec": 10.12
     }
    ]
@@ -2239,7 +2239,7 @@
    "trap": "$f(x+2)$ moves the graph left: inside the bracket, right means minus.",
    "figure": null,
    "audio": "audio/problem-42.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 25.96,
    "steps": [
     {
      "katex": "y=f(x)",
@@ -2250,19 +2250,19 @@
     {
      "katex": "+3",
      "line": "three لفوق: بره الـ bracket بـ plus three.",
-     "start_sec": 0.0,
+     "start_sec": 10.68,
      "duration_sec": 3.64
     },
     {
      "katex": "f(x-2)",
      "line": "two لليمين: جوه الـ bracket بـ minus two، يعني (x minus two).",
-     "start_sec": 0.0,
+     "start_sec": 14.32,
      "duration_sec": 5.4
     },
     {
      "katex": "y=f(x-2)+3",
      "line": "نجمع الاتنين: y equals f of (x minus two) plus three، (d).",
-     "start_sec": 0.0,
+     "start_sec": 19.72,
      "duration_sec": 6.24
     }
    ]
@@ -2296,7 +2296,7 @@
     "caption": "three line segments and an upper semicircle over [-4,6]: rising to (0,5), falling to (4,0), rising to (6,1)"
    },
    "audio": "audio/problem-43.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 32.2,
    "steps": [
     {
      "katex": "\\text{read the graph left to right}",
@@ -2307,19 +2307,19 @@
     {
      "katex": "]-4,0[\\ \\text{increasing}",
      "line": "من minus four لـ zero الـ figure بتطلع: القطعة الأولى طالعة، والـ semicircle الأول كمان طالع.",
-     "start_sec": 0.0,
+     "start_sec": 8.48,
      "duration_sec": 7.88
     },
     {
      "katex": "]0,4[\\ \\text{decreasing}",
      "line": "من zero لـ two الـ semicircle بينزل، ومن two لـ four القطعة بينزل. الاتنين مع بعض يبقوا zero لـ four.",
-     "start_sec": 0.0,
+     "start_sec": 16.36,
      "duration_sec": 8.6
     },
     {
      "katex": "]0,4[",
      "line": "من four لـ six الـ figure بتطلع تاني، فمش داخلة. يبقى الـ answer ]zero, four[، (a).",
-     "start_sec": 0.0,
+     "start_sec": 24.96,
      "duration_sec": 7.24
     }
    ]
@@ -2353,7 +2353,7 @@
     "caption": "three line segments and a lower semicircle over [-4,6]: falling to (0,-1), rising to (4,2), falling to (6,0)"
    },
    "audio": "audio/problem-44.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 35.36,
    "steps": [
     {
      "katex": "\\text{read left to right}",
@@ -2364,19 +2364,19 @@
     {
      "katex": "]-4,0[\\ \\text{decreasing}",
      "line": "القطعة الأولى من minus four لـ minus two بينزل، والـ semicircle من minus two لـ zero كمان بينزل. يبقى من minus four لـ zero كله نازل.",
-     "start_sec": 0.0,
+     "start_sec": 7.88,
      "duration_sec": 10.92
     },
     {
      "katex": "]0,4[\\ \\text{increasing}",
      "line": "من zero لـ two الـ semicircle طالع، ومن two لـ four القطعة طالعة. مش decreasing.",
-     "start_sec": 0.0,
+     "start_sec": 18.8,
      "duration_sec": 7.08
     },
     {
      "katex": "]-4,0[\\cup]4,6[",
      "line": "من four لـ six القطعة بينزل. يبقى decreasing على ]minus four, zero[ ومع ]four, six[، (b).",
-     "start_sec": 0.0,
+     "start_sec": 25.88,
      "duration_sec": 9.48
     }
    ]
@@ -2410,7 +2410,7 @@
     "caption": "three line segments and an upper semicircle over [-4,6]: rising to (0,3), falling to (2,1), rising to (4,3), falling to (6,2)"
    },
    "audio": "audio/problem-45.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 24.96,
    "steps": [
     {
      "katex": "\\text{read left to right}",
@@ -2421,19 +2421,19 @@
     {
      "katex": "]0,2[\\ \\text{decreasing}",
      "line": "من minus four لـ zero طالعة، ومن zero لـ two الـ semicircle بينزل.",
-     "start_sec": 0.0,
+     "start_sec": 7.28,
      "duration_sec": 5.88
     },
     {
      "katex": "]2,4[\\ \\text{increasing}",
      "line": "من two لـ four القطعة طالعة، فمش decreasing.",
-     "start_sec": 0.0,
+     "start_sec": 13.16,
      "duration_sec": 4.56
     },
     {
      "katex": "]0,2[\\cup]4,6[",
      "line": "من four لـ six القطعة بينزل تاني. يبقى ]zero, two[ مع ]four, six[، (c).",
-     "start_sec": 0.0,
+     "start_sec": 17.72,
      "duration_sec": 7.24
     }
    ]
@@ -2464,7 +2464,7 @@
    "trap": "Answering 4 because $2\\\\times 4=8$: a logarithm asks for the exponent, not the multiplier.",
    "figure": null,
    "audio": "audio/problem-46.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 22.24,
    "steps": [
     {
      "katex": "\\log_{2}8=x\\;\\Leftrightarrow\\;2^{x}=8",
@@ -2475,13 +2475,13 @@
     {
      "katex": "2^{3}=8",
      "line": "نجرب: two to the two equals four، two to the three equals eight. يبقى الـ exponent three.",
-     "start_sec": 0.0,
+     "start_sec": 10.8,
      "duration_sec": 8.64
     },
     {
      "katex": "\\log_{2}8=3",
      "line": "يبقى الـ log equals three، (b).",
-     "start_sec": 0.0,
+     "start_sec": 19.44,
      "duration_sec": 2.8
     }
    ]
@@ -2512,7 +2512,7 @@
    "trap": "$2$ is the size of the exponent in $9=3^{2}$, but the fraction makes it negative.",
    "figure": null,
    "audio": "audio/problem-47.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 21.12,
    "steps": [
     {
      "katex": "\\log_{3}\\dfrac{1}{9}=x\\;\\Leftrightarrow\\;3^{x}=\\dfrac{1}{9}",
@@ -2523,13 +2523,13 @@
     {
      "katex": "\\dfrac{1}{9}=3^{-2}",
      "line": "one over nine هو three to the minus two، لأن three squared equals nine، والقلب بيقلب sign الـ exponent.",
-     "start_sec": 0.0,
+     "start_sec": 8.32,
      "duration_sec": 8.96
     },
     {
      "katex": "\\log_{3}\\dfrac{1}{9}=-2",
      "line": "يبقى الـ exponent minus two، (d).",
-     "start_sec": 0.0,
+     "start_sec": 17.28,
      "duration_sec": 3.84
     }
    ]
@@ -2560,7 +2560,7 @@
    "trap": "$x>5$ is the sign-flip trap; and $x\\\\le 5$ wrongly allows $\\\\log 0$.",
    "figure": null,
    "audio": "audio/problem-48.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 24.44,
    "steps": [
     {
      "katex": "f(x)=\\log(5-x)",
@@ -2571,19 +2571,19 @@
     {
      "katex": "5-x>0",
      "line": "five minus x greater than zero.",
-     "start_sec": 0.0,
+     "start_sec": 8.4,
      "duration_sec": 3.72
     },
     {
      "katex": "x<5",
      "line": "ننقل: five greater than x، يعني x less than five.",
-     "start_sec": 0.0,
+     "start_sec": 12.12,
      "duration_sec": 6.0
     },
     {
      "katex": "x\\in(-\\infty,5)",
      "line": "يبقى (b). اللي هيختار x greater than five يبقى نسي إن الـ x عليها minus.",
-     "start_sec": 0.0,
+     "start_sec": 18.12,
      "duration_sec": 6.32
     }
    ]
@@ -2614,7 +2614,7 @@
    "trap": "$[3,\\\\infty)$ includes 3, but at $x=3$ the two sides are equal, not greater.",
    "figure": null,
    "audio": "audio/problem-49.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 30.08,
    "steps": [
     {
      "katex": "2^{x}>8",
@@ -2625,19 +2625,19 @@
     {
      "katex": "2^{x}>2^{3}",
      "line": "نكتب eight equals two to the three.",
-     "start_sec": 0.0,
+     "start_sec": 8.84,
      "duration_sec": 3.44
     },
     {
      "katex": "x>3",
      "line": "الـ base two greater than one، فالـ exponential function increasing، يعني المقارنة تفضل زي ما هي: x greater than three.",
-     "start_sec": 0.0,
+     "start_sec": 12.28,
      "duration_sec": 9.72
     },
     {
      "katex": "x\\in(3,\\infty)",
      "line": "بالـ interval: (three, infinity)، (a). ولو الـ base كان less than one، الاتجاه كان اتقلب.",
-     "start_sec": 0.0,
+     "start_sec": 22.0,
      "duration_sec": 8.08
     }
    ]
@@ -2668,7 +2668,7 @@
    "trap": "$\\\\frac{\\\\pi}{2}$ comes from dividing by 4 or multiplying instead of dividing by 2.",
    "figure": null,
    "audio": "audio/problem-50.mp3",
-   "duration_sec": 0.0,
+   "duration_sec": 19.88,
    "steps": [
     {
      "katex": "\\sin x:\\ \\text{period }2\\pi",
@@ -2679,13 +2679,13 @@
     {
      "katex": "T=\\dfrac{2\\pi}{2}",
      "line": "لما نضرب الـ x في number، الـ function بتتكرر أسرع. الـ rule: نقسم الـ period الأصلي على الـ coefficient.",
-     "start_sec": 0.0,
+     "start_sec": 7.72,
      "duration_sec": 9.4
     },
     {
      "katex": "T=\\pi",
      "line": "يبقى الـ period pi، (b).",
-     "start_sec": 0.0,
+     "start_sec": 17.12,
      "duration_sec": 2.76
     }
    ]
