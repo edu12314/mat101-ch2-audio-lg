@@ -1,0 +1,2251 @@
+{
+ "title": "MAT 101 · Chapter 2 — Functions",
+ "language": "ar-EG (languages track: mathematical terms spoken in English)",
+ "voice": "Leda",
+ "created": "2026-12-25",
+ "steps": [
+  {
+   "index": 1,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 1,
+   "chip": "Chapter 2 · opening",
+   "line": "أهلاً بيك في Chapter Two، الـ functions. الفصل ده عن علاقة بين حاجتين: تدخل واحدة، تطلع التانية. والـ domain والـ range هيمشوا معانا من أول الفصل لآخره.",
+   "audio": "audio/step-001.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 11.52,
+   "screen_katex": "\\text{Chapter 2}\\quad\\cdot\\quad\\text{Functions}",
+   "animation": "Chapter card fades up on the empty board.",
+   "visible_blocks": [
+    "card"
+   ],
+   "wav": "/downloads/speech-20261225-003326.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 2,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 2,
+   "chip": "a machine",
+   "line": "تخيل الـ function ماكينة: بتحط فيها input، بتطلعلك output. f of x معناها: الـ output اللي الماكينة طلعته لما دخلت فيها x. والمثال اللي في دماغك دلوقتي هو الماكينة اللي بتعمل squaring.",
+   "audio": "audio/step-002.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 14.96,
+   "screen_katex": "x\\;\\xrightarrow{\\;f\\;}\\;f(x)",
+   "animation": "Card clears; a single arrow x → f(x) draws left to right, the f sitting on the arrow like a machine.",
+   "visible_blocks": [
+    "mach"
+   ],
+   "wav": "/downloads/speech-20261225-003332.wav",
+   "start_sec": 11.52
+  },
+  {
+   "index": 3,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 3,
+   "chip": "definition",
+   "line": "والتعريف: قاعدة بين input، وده الـ independent variable، و output، وده الـ dependent variable، بشرط إن كل input يديك output one بس. one بس، مش two. لو أعطاك two، يبقى مش function.",
+   "audio": "audio/step-003.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 14.56,
+   "screen_katex": "\\text{each input}\\;\\longrightarrow\\;\\text{exactly one output}",
+   "animation": "The definition lands under it and the word \"one\" pulses twice as it is said.",
+   "visible_blocks": [
+    "mach",
+    "def"
+   ],
+   "wav": "/downloads/speech-20261225-003340.wav",
+   "start_sec": 26.48
+  },
+  {
+   "index": 4,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 4,
+   "chip": "f : D → E",
+   "line": "وبنكتبها f from D to E. الـ D هو الـ domain، يعني كل الـ inputs المسموحة. والـ E هو الـ codomain، يعني الـ outputs اللي ممكن تطلع.",
+   "audio": "audio/step-004.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 11.56,
+   "screen_katex": "f:\\;D\\longrightarrow E",
+   "animation": "The notation f : D → E draws its arrow last; D and E settle at each end.",
+   "visible_blocks": [
+    "mach",
+    "def",
+    "not"
+   ],
+   "wav": "/downloads/speech-20261225-003346.wav",
+   "start_sec": 41.04
+  },
+  {
+   "index": 5,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 5,
+   "chip": "squaring",
+   "line": "مثال: الـ squaring. zero يديك zero، one يديك one، minus one يديك one، و ten يديك one hundred. كل input طلع output واحد، يبقى function عادي.",
+   "audio": "audio/step-005.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 13.36,
+   "screen_katex": "\\begin{array}{c|c} x & x^{2}\\\\ \\hline 0&0\\\\ 1&1\\\\ -1&1\\\\ 10&100 \\end{array}",
+   "animation": "The arrow and definition clear; the squaring table writes itself row by row, each output appearing as its input row is read.",
+   "visible_blocks": [
+    "tab"
+   ],
+   "wav": "/downloads/speech-20261225-003352.wav",
+   "start_sec": 52.6
+  },
+  {
+   "index": 6,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 6,
+   "chip": "not one-to-one",
+   "line": "بس خد بالك: minus one و one، الاتنين طلعوا one. يبقى الـ squaring function، لكنها مش one-to-one. الـ one-to-one معناها كل input ليه output مختلف، ومحدش بيتشارك مع حد.",
+   "audio": "audio/step-006.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 14.64,
+   "screen_katex": "f(-1)=f(1)=1\\;\\Longrightarrow\\;\\text{not one-to-one}",
+   "animation": "The two rows −1→1 and 1→1 lift and move together, the two 1s merge into a single highlighted 1, and the \"not one-to-one\" line lands.",
+   "visible_blocks": [
+    "tab",
+    "oto"
+   ],
+   "wav": "/downloads/speech-20261225-003359.wav",
+   "start_sec": 65.96
+  },
+  {
+   "index": 7,
+   "scene": "s01",
+   "scene_title": "§2.1 · Functions and function notation",
+   "section": "§2.1 · What a function is",
+   "step_in_scene": 7,
+   "chip": "domain · codomain · range",
+   "line": "وفي المثال بتاعنا: الـ domain from one to four، والـ codomain لحد ten، لكن الـ range بس الـ numbers اللي طلعت فعلاً: three، five، seven، و nine. خد القاعدة دي معاك: الـ range دايماً جزء من الـ codomain، أو يساويه.",
+   "audio": "audio/step-007.wav",
+   "scene_audio": "audio/s01.mp3",
+   "duration_sec": 18.92,
+   "screen_katex": "D(f)=\\{1,2,3,4\\},\\quad \\mathrm{Cod}(f)=\\{1,\\dots,10\\},\\quad R(f)=\\{3,5,7,9\\}",
+   "animation": "The table clears; the three sets appear in order — D, then Cod, then R — and R lands inside the codomain with a bracket showing it is a subset.",
+   "visible_blocks": [
+    "dcr"
+   ],
+   "wav": "/downloads/speech-20261225-003406.wav",
+   "start_sec": 80.6
+  },
+  {
+   "index": 8,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 1,
+   "chip": "§2.1 · quadrants",
+   "line": "قبل الـ graph، لازم النظام: two axes، x و y، و four quadrants. الـ signs هي اللي بتحدد الـ quadrant: positive positive الـ first، negative positive الـ second، negative negative الـ third، positive negative الـ fourth.",
+   "audio": "audio/step-008.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 16.56,
+   "screen_katex": "\\text{I}(+,+)\\qquad \\text{II}(-,+)\\qquad \\text{III}(-,-)\\qquad \\text{IV}(+,-)",
+   "animation": "Four quadrant labels land one after another in the four corners of an empty frame, each with its sign pair.",
+   "visible_blocks": [
+    "quad"
+   ],
+   "wav": "/downloads/speech-20261225-003413.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 9,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 2,
+   "chip": "ordered pairs",
+   "line": "وأي point بنكتبها (x, y). five و three في الـ first، two و minus one في الـ fourth، minus two و minus three في الـ third، و minus four و two في الـ second.",
+   "audio": "audio/step-009.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 12.08,
+   "screen_katex": "(5,3)\\in\\text{I},\\quad (2,-1)\\in\\text{IV},\\quad (-2,-3)\\in\\text{III},\\quad (-4,2)\\in\\text{II}",
+   "animation": "Four points drop onto the plane one at a time; each one is labelled with its quadrant as it lands.",
+   "visible_blocks": [
+    "quad",
+    "pts"
+   ],
+   "wav": "/downloads/speech-20261225-003419.wav",
+   "start_sec": 16.56
+  },
+  {
+   "index": 10,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 3,
+   "chip": "the graph",
+   "line": "والـ graph بتاع الـ function هو كل الـ points (x, f of x)، لكل x في الـ domain. يعني الـ graph مش زينة، الـ graph ده الـ function نفسها بشكل تاني.",
+   "audio": "audio/step-010.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 11.04,
+   "screen_katex": "\\text{graph}=\\{(x,f(x)):\\;x\\in D\\}",
+   "animation": "The points and labels clear; the graph definition appears, and a curve is sketched as the set of pairs.",
+   "visible_blocks": [
+    "gr"
+   ],
+   "wav": "/downloads/speech-20261225-003425.wav",
+   "start_sec": 28.64
+  },
+  {
+   "index": 11,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 4,
+   "chip": "constant",
+   "line": "أبسط واحدة: الـ constant function، f of x equals C. horizontal line، لأن الـ output مش بيتغير مهما غيّرت x.",
+   "audio": "audio/step-011.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 8.6,
+   "screen_katex": "y=C\\quad\\text{(constant)}",
+   "animation": "A horizontal line draws across the frame — the constant function.",
+   "visible_blocks": [
+    "pc"
+   ],
+   "wav": "/downloads/speech-20261225-003431.wav",
+   "start_sec": 39.68
+  },
+  {
+   "index": 12,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 5,
+   "chip": "identity",
+   "line": "وبعدها الـ identity: f of x equals x. diagonal line بـ forty five degrees، كل point عليه الـ y بتاعتها equals الـ x.",
+   "audio": "audio/step-012.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 10.76,
+   "screen_katex": "y=x\\quad\\text{(identity)}",
+   "animation": "The line swings up into the 45° identity, pivoting about the origin.",
+   "visible_blocks": [
+    "pi"
+   ],
+   "wav": "/downloads/speech-20261225-003436.wav",
+   "start_sec": 48.28
+  },
+  {
+   "index": 13,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 6,
+   "chip": "y = m x",
+   "line": "وبعدها y equals m x. لو m three، الـ line بيطلع بسرعة. ولو m one half، بيطلع بالراحة. الـ m هو الـ slope، وهو اللي بيحكم الميل.",
+   "audio": "audio/step-013.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 13.08,
+   "screen_katex": "y=mx,\\quad m=3",
+   "animation": "The slope steepens to m = 3, then eases back toward m = ½, so the slope is seen to be the number in front of x.",
+   "visible_blocks": [
+    "pm"
+   ],
+   "wav": "/downloads/speech-20261225-003443.wav",
+   "start_sec": 59.04
+  },
+  {
+   "index": 14,
+   "scene": "s02",
+   "scene_title": "§2.1–2.2 · The plane and the graph",
+   "section": "§2.1–2.2 · The plane and the graph",
+   "step_in_scene": 7,
+   "chip": "vertical shift",
+   "line": "ولو زوّدت constant: f of x plus c، الـ line كله بيطلع لفوق c، ولو c negative بينزل. زي two x plus three اللي فوق، و two x minus five اللي تحت.",
+   "audio": "audio/step-014.wav",
+   "scene_audio": "audio/s02.mp3",
+   "duration_sec": 13.64,
+   "screen_katex": "y=2x+3,\\qquad y=2x-5",
+   "animation": "Two parallel lines appear, one lifted by +3 and one dropped by −5, with the shift distance marked on the y-axis.",
+   "visible_blocks": [
+    "ps"
+   ],
+   "wav": "/downloads/speech-20261225-003449.wav",
+   "start_sec": 72.12
+  },
+  {
+   "index": 15,
+   "scene": "s03",
+   "scene_title": "§2.2 · Shifts and reflections",
+   "section": "§2.2 · Shifts and reflections",
+   "step_in_scene": 1,
+   "chip": "horizontal shift",
+   "line": "الـ horizontal shift: f of (x minus h)، مع h positive، بتزحّ الـ graph لليمين h. ولو h negative، لشمال. وخد بالك: الـ sign جوه الـ bracket عكس الاتجاه اللي بتتوقعه.",
+   "audio": "audio/step-015.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 16.28,
+   "screen_katex": "f(x-h),\\;h>0\\;\\Longrightarrow\\;\\text{shift right } h",
+   "animation": "The rule f(x−h) writes itself and an arrow shows \"right\" for h > 0.",
+   "visible_blocks": [
+    "h"
+   ],
+   "wav": "/downloads/speech-20261225-003455.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 16,
+   "scene": "s03",
+   "scene_title": "§2.2 · Shifts and reflections",
+   "section": "§2.2 · Shifts and reflections",
+   "step_in_scene": 2,
+   "chip": "(x−3)²",
+   "line": "مثال: x minus three، الكل squared. نفس الـ parabola بالظبط، بس مرفوعة لليمين three. الـ graph الأزرق هو الأصل، والأحمر بعد الـ shift.",
+   "audio": "audio/step-016.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 12.16,
+   "screen_katex": "y=(x-3)^{2}",
+   "animation": "The blue parabola draws, then a copy of it slides three units to the right in red.",
+   "visible_blocks": [
+    "hp"
+   ],
+   "wav": "/downloads/speech-20261225-003502.wav",
+   "start_sec": 16.28
+  },
+  {
+   "index": 17,
+   "scene": "s03",
+   "scene_title": "§2.2 · Shifts and reflections",
+   "section": "§2.2 · Shifts and reflections",
+   "step_in_scene": 3,
+   "chip": "−f(x) · across x",
+   "line": "والـ reflection: minus f of x بتقلب الـ graph حول محور x. اللي كان فوق يروح تحت، وكل point (x, y) بتبقى (x, minus y).",
+   "audio": "audio/step-017.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 11.28,
+   "screen_katex": "-f(x)\\;\\text{reflects across the }x\\text{-axis}",
+   "animation": "The graph clears; −f(x) appears and the line flips over the x-axis, each point mirrored downward.",
+   "visible_blocks": [
+    "r1",
+    "r1p"
+   ],
+   "wav": "/downloads/speech-20261225-003512.wav",
+   "start_sec": 28.44
+  },
+  {
+   "index": 18,
+   "scene": "s03",
+   "scene_title": "§2.2 · Shifts and reflections",
+   "section": "§2.2 · Shifts and reflections",
+   "step_in_scene": 4,
+   "chip": "f(−x) · across y",
+   "line": "و f of minus x بتقلب حول محور y. اللي كان يمين يروح شمال. لاحظ إن الاتنين بيشوفوا نفس الـ graph من زاوية تانية.",
+   "audio": "audio/step-018.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 9.32,
+   "screen_katex": "f(-x)\\;\\text{reflects across the }y\\text{-axis}",
+   "animation": "f(−x) appears and the curve flips across the y-axis, left and right swapping.",
+   "visible_blocks": [
+    "r2",
+    "r2p"
+   ],
+   "wav": "/downloads/speech-20261225-003517.wav",
+   "start_sec": 39.72
+  },
+  {
+   "index": 19,
+   "scene": "s03",
+   "scene_title": "§2.2 · Shifts and reflections",
+   "section": "§2.2 · Shifts and reflections",
+   "step_in_scene": 5,
+   "chip": "|x|",
+   "line": "والـ absolute value: f of x equals absolute x. على شكل V، الـ vertex عند zero، ودايماً positive أو zero، ومش بياخد values negative أبداً.",
+   "audio": "audio/step-019.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 11.44,
+   "screen_katex": "f(x)=|x|",
+   "animation": "A V-shape draws from its vertex outward, both branches at once.",
+   "visible_blocks": [
+    "abs",
+    "absp"
+   ],
+   "wav": "/downloads/speech-20261225-003524.wav",
+   "start_sec": 49.04
+  },
+  {
+   "index": 20,
+   "scene": "s03",
+   "scene_title": "§2.2 · Shifts and reflections",
+   "section": "§2.2 · Shifts and reflections",
+   "step_in_scene": 6,
+   "chip": "the rules",
+   "line": "والخلاصة اللي تحفظها: plus برّه الـ bracket بيزح فوق وتحت، و plus جوّه الـ bracket بيزح يمين وشمال. و minus برّه بيقلب حول x، و minus جوّه بيقلب حول y.",
+   "audio": "audio/step-020.wav",
+   "scene_audio": "audio/s03.mp3",
+   "duration_sec": 14.2,
+   "screen_katex": "f(x)=|x|",
+   "animation": "All four rules land in one compact stack: +c up, (x−h) right, −f(x) over x, f(−x) over y.",
+   "visible_blocks": [
+    "abs",
+    "absp"
+   ],
+   "wav": "/downloads/speech-20261225-003530.wav",
+   "start_sec": 60.48
+  },
+  {
+   "index": 21,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 1,
+   "chip": "§2.2 · xⁿ",
+   "line": "الـ power functions: f of x equals x to the n، و n constant. وشكل الـ graph بيتحدد بالـ n، وده اللي بيخليها سؤال سهل لو عرفت الحالة.",
+   "audio": "audio/step-021.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 11.12,
+   "screen_katex": "f(x)=x^{n}",
+   "animation": "The general form xⁿ writes itself.",
+   "visible_blocks": [
+    "p0"
+   ],
+   "wav": "/downloads/speech-20261225-003536.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 22,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 2,
+   "chip": "n even / n odd",
+   "line": "لو n even، زي x squared أو x to the fourth: الـ graph بيفتح لفوق ومتماثل حول محور y. ولو n odd، زي x cubed: بيعدي من الـ origin، شمال تحت ويمين فوق.",
+   "audio": "audio/step-022.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 13.76,
+   "screen_katex": "y=x^{2}\\quad\\text{and}\\quad y=x^{3}",
+   "animation": "A parabola and a cubic draw together in two colours so even and odd shapes are compared side by side.",
+   "visible_blocks": [
+    "pe"
+   ],
+   "wav": "/downloads/speech-20261225-003543.wav",
+   "start_sec": 11.12
+  },
+  {
+   "index": 23,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 3,
+   "chip": "n = −1",
+   "line": "ولو n negative: x to the minus one، يعني one over x. الـ domain كل الـ numbers ما عدا zero، والـ range برضه ما عدا zero، لأن one over x عمرها ما equals zero.",
+   "audio": "audio/step-023.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 11.8,
+   "screen_katex": "f(x)=\\frac{1}{x}:\\quad D=\\mathbb{R}-\\{0\\},\\;R=\\mathbb{R}-\\{0\\}",
+   "animation": "The two curves clear; 1/x draws as two branches, and its domain and range appear with the hole at 0 marked.",
+   "visible_blocks": [
+    "p1",
+    "p1p"
+   ],
+   "wav": "/downloads/speech-20261225-003550.wav",
+   "start_sec": 24.88
+  },
+  {
+   "index": 24,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 4,
+   "chip": "n = −2",
+   "line": "و one over x squared: الـ domain برضه ما عدا zero، لكن الـ range من zero لـ infinity مفتوح، لأن الـ square دايماً positive، فالـ output دايماً positive.",
+   "audio": "audio/step-024.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 11.72,
+   "screen_katex": "g(x)=\\frac{1}{x^{2}}:\\quad D=\\mathbb{R}-\\{0\\},\\;R=\\,]0,\\infty[",
+   "animation": "1/x² draws, both branches above the axis, and the range ]0,∞[ is highlighted.",
+   "visible_blocks": [
+    "p2",
+    "p2p"
+   ],
+   "wav": "/downloads/speech-20261225-003556.wav",
+   "start_sec": 36.68
+  },
+  {
+   "index": 25,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 5,
+   "chip": "n = ½",
+   "line": "ولو n one half: root x. الـ domain من zero لـ infinity بس، لأن الـ root بتاع الـ negative مش real. والـ range برضه من zero لـ infinity.",
+   "audio": "audio/step-025.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 12.68,
+   "screen_katex": "f(x)=\\sqrt{x}:\\quad D=[0,\\infty[,\\;R=[0,\\infty[",
+   "animation": "The square-root curve draws from the origin rightward only, and the domain [0,∞[ is shown on a line.",
+   "visible_blocks": [
+    "p3",
+    "p3p"
+   ],
+   "wav": "/downloads/speech-20261225-003602.wav",
+   "start_sec": 48.4
+  },
+  {
+   "index": 26,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 6,
+   "chip": "piecewise",
+   "line": "وفيه الـ piecewise: الـ function اللي ليها أكتر من قاعدة، وكل قاعدة ليها شرطها. زي absolute x: equals x لو x positive أو zero، و equals minus x لو x negative.",
+   "audio": "audio/step-026.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 13.36,
+   "screen_katex": "|x|=\\begin{cases}x & x\\ge 0\\\\ -x & x<0\\end{cases}",
+   "animation": "The piecewise bracket draws, then each case appears on its own line.",
+   "visible_blocks": [
+    "pw"
+   ],
+   "wav": "/downloads/speech-20261225-003609.wav",
+   "start_sec": 61.08
+  },
+  {
+   "index": 27,
+   "scene": "s04",
+   "scene_title": "§2.2 · Power functions",
+   "section": "§2.2 · Power functions",
+   "step_in_scene": 7,
+   "chip": "compare",
+   "line": "فخد بالك: كل حالة ليها شكل و domain و range مختلفين. مش كلهم زي بعض، والسؤال بيركز على الحالة الصعبة، مش السهلة.",
+   "audio": "audio/step-027.wav",
+   "scene_audio": "audio/s04.mp3",
+   "duration_sec": 10.56,
+   "screen_katex": "|x|=\\begin{cases}x & x\\ge 0\\\\ -x & x<0\\end{cases}",
+   "animation": "The four cases stack up side by side, each with its own shape, domain and range, so the differences are visible at a glance.",
+   "visible_blocks": [
+    "pw"
+   ],
+   "wav": "/downloads/speech-20261225-003614.wav",
+   "start_sec": 74.44
+  },
+  {
+   "index": 28,
+   "scene": "s05",
+   "scene_title": "§2.3 · Injective functions",
+   "section": "§2.3 · Injective functions",
+   "step_in_scene": 1,
+   "chip": "§2.3 · definition",
+   "line": "الـ injective، أو one-to-one. التعريف بالـ equation: لو f of x one equals f of x two، يبقى لازم x one equals x two. يعني مستحيل two مختلفين يدوك نفس الـ output.",
+   "audio": "audio/step-028.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 16.44,
+   "screen_katex": "f(x_{1})=f(x_{2})\\;\\Longrightarrow\\;x_{1}=x_{2}",
+   "animation": "The implication writes itself, with x₁ = x₂ highlighted at the end.",
+   "visible_blocks": [
+    "d1"
+   ],
+   "wav": "/downloads/speech-20261225-003621.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 29,
+   "scene": "s05",
+   "scene_title": "§2.3 · Injective functions",
+   "section": "§2.3 · Injective functions",
+   "step_in_scene": 2,
+   "chip": "the same thing",
+   "line": "وبصيغة تانية مكافئة: لو الـ two x مختلفين، يبقى الـ output مختلف. نفس الكلام، بس من الناحية التانية.",
+   "audio": "audio/step-029.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 8.52,
+   "screen_katex": "x_{1}\\neq x_{2}\\;\\Longrightarrow\\;f(x_{1})\\neq f(x_{2})",
+   "animation": "The contrapositive slides in underneath, the two x-terms swapping sides as it lands.",
+   "visible_blocks": [
+    "d1",
+    "d2"
+   ],
+   "wav": "/downloads/speech-20261225-003626.wav",
+   "start_sec": 16.44
+  },
+  {
+   "index": 30,
+   "scene": "s05",
+   "scene_title": "§2.3 · Injective functions",
+   "section": "§2.3 · Injective functions",
+   "step_in_scene": 3,
+   "chip": "how to prove",
+   "line": "علشان تثبت إنها injective: خد x one و x two مختلفين، وأثبت إن الـ values مختلفة. وعلشان تنفي: مثال واحد كفاية، تلاقي two مختلفين بنفس الـ value.",
+   "audio": "audio/step-030.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 11.96,
+   "screen_katex": "\\text{prove: take } x_{1}\\neq x_{2}\\text{ and show } f(x_{1})\\neq f(x_{2})\\quad \\text{disprove: one pair with } x_{1}\\neq x_{2},\\;f(x_{1})=f(x_{2})",
+   "animation": "The two proof strategies appear as two short lines, prove on top and disprove below.",
+   "visible_blocks": [
+    "how",
+    "how2"
+   ],
+   "wav": "/downloads/speech-20261225-003632.wav",
+   "start_sec": 24.96
+  },
+  {
+   "index": 31,
+   "scene": "s05",
+   "scene_title": "§2.3 · Injective functions",
+   "section": "§2.3 · Injective functions",
+   "step_in_scene": 4,
+   "chip": "x² fails",
+   "line": "زي x squared: f of minus two equals f of two equals four. خلاص، لقينا two مختلفين بنفس الـ output، يبقى مش injective.",
+   "audio": "audio/step-031.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 12.56,
+   "screen_katex": "f(x)=x^{2}:\\quad f(-2)=f(2)=4\\;\\Longrightarrow\\;\\text{not injective}",
+   "animation": "The counterexample lands: −2 and 2 slide onto the same output 4, the two arrows meeting at one point.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "wav": "/downloads/speech-20261225-003638.wav",
+   "start_sec": 36.92
+  },
+  {
+   "index": 32,
+   "scene": "s05",
+   "scene_title": "§2.3 · Injective functions",
+   "section": "§2.3 · Injective functions",
+   "step_in_scene": 5,
+   "chip": "horizontal line test",
+   "line": "وفيه اختبار هندسي أسرع بكتير: الـ horizontal line test. الـ function injective لو كل horizontal line بيقطع الـ graph في point واحدة على الأكثر.",
+   "audio": "audio/step-032.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 9.92,
+   "screen_katex": "\\text{every horizontal line meets the graph at most once}",
+   "animation": "The horizontal line test appears; a straight horizontal line sweeps across the frame.",
+   "visible_blocks": [
+    "hlt"
+   ],
+   "wav": "/downloads/speech-20261225-003644.wav",
+   "start_sec": 49.48
+  },
+  {
+   "index": 33,
+   "scene": "s05",
+   "scene_title": "§2.3 · Injective functions",
+   "section": "§2.3 · Injective functions",
+   "step_in_scene": 6,
+   "chip": "HLT in action",
+   "line": "الـ parabola: الـ horizontal line بيقطعها في two points، فبتفشل. والـ diagonal line: بيقطعه في point واحدة بس، فبينجح. وده اللي بيوفر عليك وقت في الامتحان.",
+   "audio": "audio/step-033.wav",
+   "scene_audio": "audio/s05.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "y=x^{2}-1:\\;\\text{fails the horizontal line test}",
+   "animation": "The parabola draws, a horizontal line crosses it at two marked points, and the \"fails\" verdict lands in red.",
+   "visible_blocks": [
+    "hltp"
+   ],
+   "wav": "/downloads/speech-20261225-003651.wav",
+   "start_sec": 59.4
+  },
+  {
+   "index": 34,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 1,
+   "chip": "§2.3 · the idea",
+   "line": "لو الـ function injective، يبقى كل y في الـ range جاي من x واحدة بالظبط. وده اللي بيخلينا نعكس الاتجاه ونعمل function جديدة.",
+   "audio": "audio/step-034.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 9.16,
+   "screen_katex": "y\\in R(f)\\;\\Longrightarrow\\;\\exists!\\,x:\\;f(x)=y",
+   "animation": "The uniqueness statement appears: for each y in the range there is exactly one x.",
+   "visible_blocks": [
+    "idea"
+   ],
+   "wav": "/downloads/speech-20261225-003656.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 35,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 2,
+   "chip": "definition",
+   "line": "الـ inverse: f inverse of y equals x، لو وفقط لو، f of x equals y. يعني بنبدّل الأدوار: الـ output بقى input، والـ input بقى output.",
+   "audio": "audio/step-035.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.48,
+   "screen_katex": "f^{-1}(y)=x\\iff f(x)=y",
+   "animation": "The definition flips: the arrow between x and y reverses direction, showing the roles swapping.",
+   "visible_blocks": [
+    "def"
+   ],
+   "wav": "/downloads/speech-20261225-003703.wav",
+   "start_sec": 9.16
+  },
+  {
+   "index": 36,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 3,
+   "chip": "three steps",
+   "line": "و three خطوات ثابتة: one، خلي y equals f of x. two، حل الـ equation في x. three، الـ range بتاع f هو الـ domain بتاع الـ inverse.",
+   "audio": "audio/step-036.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.04,
+   "screen_katex": "\\text{1: } y=f(x)\\quad\\text{2: solve for } x\\quad\\text{3: } D(f^{-1})=R(f)",
+   "animation": "Three numbered steps land in sequence.",
+   "visible_blocks": [
+    "st"
+   ],
+   "wav": "/downloads/speech-20261225-003708.wav",
+   "start_sec": 22.64
+  },
+  {
+   "index": 37,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 4,
+   "chip": "f(x) = 2x³+1",
+   "line": "مثال: f of x equals two x cubed plus one. الـ first step: y equals two x cubed plus one.",
+   "audio": "audio/step-037.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 9.72,
+   "screen_katex": "f(x)=2x^{3}+1",
+   "animation": "The example function writes itself.",
+   "visible_blocks": [
+    "e1"
+   ],
+   "wav": "/downloads/speech-20261225-003714.wav",
+   "start_sec": 35.68
+  },
+  {
+   "index": 38,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 5,
+   "chip": "solve for x",
+   "line": "أعزل: y minus one equals two x cubed، يبقى x cubed equals y minus one over two. خلاص، الـ x بقت لوحدها.",
+   "audio": "audio/step-038.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 11.0,
+   "screen_katex": "y=2x^{3}+1\\;\\Longrightarrow\\;x^{3}=\\frac{y-1}{2}",
+   "animation": "The equation is rearranged on screen: the +1 moves across, the 2 divides, x³ is isolated.",
+   "visible_blocks": [
+    "e1",
+    "e2"
+   ],
+   "wav": "/downloads/speech-20261225-003720.wav",
+   "start_sec": 45.4
+  },
+  {
+   "index": 39,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 6,
+   "chip": "the inverse",
+   "line": "آخد الـ cube root: x equals cube root of y minus one over two. يبقى الـ inverse: f inverse of x equals cube root of x minus one over two، والـ domain كل الـ numbers.",
+   "audio": "audio/step-039.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 16.56,
+   "screen_katex": "f^{-1}(x)=\\sqrt[3]{\\frac{x-1}{2}}",
+   "animation": "The cube root is taken and the inverse lands, with D = R under it.",
+   "visible_blocks": [
+    "e3"
+   ],
+   "wav": "/downloads/speech-20261225-003727.wav",
+   "start_sec": 56.4
+  },
+  {
+   "index": 40,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 7,
+   "chip": "with a restriction",
+   "line": "ومثال تاني، وفيه شرط مهم: g of x equals x squared، بس على [zero, infinity). الشرط ده اللي خلاها injective، عشان كده الـ inverse بتاعها root x.",
+   "audio": "audio/step-040.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 13.44,
+   "screen_katex": "g(x)=x^{2},\\;x\\ge 0\\;\\Longrightarrow\\;g^{-1}(x)=\\sqrt{x}",
+   "animation": "The second example appears with its restriction x ≥ 0 highlighted, then the inverse √x drops out.",
+   "visible_blocks": [
+    "e4"
+   ],
+   "wav": "/downloads/speech-20261225-003733.wav",
+   "start_sec": 72.96
+  },
+  {
+   "index": 41,
+   "scene": "s06",
+   "scene_title": "§2.3 · The inverse function",
+   "section": "§2.3 · The inverse function",
+   "step_in_scene": 8,
+   "chip": "symmetric about y = x",
+   "line": "وآخر حاجة، وهي اللي بتتسأل في الـ graph: الـ graph بتاع f والـ graph بتاع f inverse متماثلين حول الـ line y equals x. لأن كل point (a, b) بتبقى (b, a).",
+   "audio": "audio/step-041.wav",
+   "scene_audio": "audio/s06.mp3",
+   "duration_sec": 14.56,
+   "screen_katex": "y=x^{2}\\;\\text{and}\\;y=\\sqrt{x}\\;\\text{about}\\;y=x",
+   "animation": "A parabola branch and a square-root branch draw on the same axes, and the line y = x is drawn between them as the mirror.",
+   "visible_blocks": [
+    "sym"
+   ],
+   "wav": "/downloads/speech-20261225-003740.wav",
+   "start_sec": 86.4
+  },
+  {
+   "index": 42,
+   "scene": "s07",
+   "scene_title": "§2.3 · Finding the range",
+   "section": "§2.3 · Finding the range",
+   "step_in_scene": 1,
+   "chip": "§2.3 · range",
+   "line": "الـ range: كل الـ outputs اللي بتطلع فعلاً من الـ function. بالرموز: كل y في B، بشرط إن فيه x في A بيطلعها. مش كل الـ codomain، بس اللي بيتحقق.",
+   "audio": "audio/step-042.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 12.4,
+   "screen_katex": "R(f)=\\{y\\in B:\\;y=f(x)\\ \\text{for some } x\\in A\\}",
+   "animation": "The set-builder definition of the range writes itself.",
+   "visible_blocks": [
+    "r0"
+   ],
+   "wav": "/downloads/speech-20261225-003746.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 43,
+   "scene": "s07",
+   "scene_title": "§2.3 · Finding the range",
+   "section": "§2.3 · Finding the range",
+   "step_in_scene": 2,
+   "chip": "the method",
+   "line": "والطريقة الجبرية three خطوات: خلي y equals f of x، حل في x، وبعدين الـ range هي كل الـ y اللي بتسمح بحل. الـ y اللي مفيش لها x، بتشيلها.",
+   "audio": "audio/step-043.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 12.44,
+   "screen_katex": "\\text{1: } y=f(x)\\quad\\text{2: solve for } x\\quad\\text{3: keep the } y \\text{ that allow a solution}",
+   "animation": "The three steps appear in order.",
+   "visible_blocks": [
+    "rs"
+   ],
+   "wav": "/downloads/speech-20261225-003752.wav",
+   "start_sec": 12.4
+  },
+  {
+   "index": 44,
+   "scene": "s07",
+   "scene_title": "§2.3 · Finding the range",
+   "section": "§2.3 · Finding the range",
+   "step_in_scene": 3,
+   "chip": "f(x) = x²+2",
+   "line": "مثال: f of x equals x squared plus two. y equals x squared plus two، يبقى x squared equals y minus two.",
+   "audio": "audio/step-044.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 11.12,
+   "screen_katex": "f(x)=x^{2}+2\\;\\Longrightarrow\\;x^{2}=y-2",
+   "animation": "The example writes itself and the equation is rearranged to x² = y − 2.",
+   "visible_blocks": [
+    "e1"
+   ],
+   "wav": "/downloads/speech-20261225-003758.wav",
+   "start_sec": 24.84
+  },
+  {
+   "index": 45,
+   "scene": "s07",
+   "scene_title": "§2.3 · Finding the range",
+   "section": "§2.3 · Finding the range",
+   "step_in_scene": 4,
+   "chip": "R = [2, ∞[",
+   "line": "والـ x squared دايماً positive أو zero، فمحتاج y minus two greater than or equal to zero. يعني y greater than or equal to two. الـ range من two لـ infinity.",
+   "audio": "audio/step-045.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 12.48,
+   "screen_katex": "y-2\\ge 0\\;\\Longrightarrow\\;y\\ge 2\\;\\Longrightarrow\\;R(f)=[2,\\infty[",
+   "animation": "The condition y − 2 ≥ 0 lands, then the interval [2,∞[ sweeps out on a number line.",
+   "visible_blocks": [
+    "e2",
+    "nl"
+   ],
+   "wav": "/downloads/speech-20261225-003804.wav",
+   "start_sec": 35.96
+  },
+  {
+   "index": 46,
+   "scene": "s07",
+   "scene_title": "§2.3 · Finding the range",
+   "section": "§2.3 · Finding the range",
+   "step_in_scene": 5,
+   "chip": "check on the graph",
+   "line": "وشوف الـ graph بيتأكد: parabola، الـ vertex بتاعها عند (zero، two)، وده أقل point فيها. أي y تحتها مفيش لها x خالص.",
+   "audio": "audio/step-046.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 9.28,
+   "screen_katex": "y=x^{2}+2",
+   "animation": "The parabola draws and the vertex (0,2) drops onto it as the lowest point; the region below the vertex is shaded out.",
+   "visible_blocks": [
+    "par"
+   ],
+   "wav": "/downloads/speech-20261225-003810.wav",
+   "start_sec": 48.44
+  },
+  {
+   "index": 47,
+   "scene": "s07",
+   "scene_title": "§2.3 · Finding the range",
+   "section": "§2.3 · Finding the range",
+   "step_in_scene": 6,
+   "chip": "a fractional case",
+   "line": "ومثال فيه fraction: one over x minus three. أعزل: x equals three plus one over y. والـ y مينفعش يكون zero، يبقى الـ range كل الـ numbers ما عدا zero.",
+   "audio": "audio/step-047.wav",
+   "scene_audio": "audio/s07.mp3",
+   "duration_sec": 13.2,
+   "screen_katex": "f(x)=\\frac{1}{x-3}\\;\\Longrightarrow\\;x=3+\\frac{1}{y}\\;\\Longrightarrow\\;R(f)=\\mathbb{R}-\\{0\\}",
+   "animation": "The fractional example appears and the algebra shows x = 3 + 1/y, with y = 0 struck out of the range.",
+   "visible_blocks": [
+    "e3"
+   ],
+   "wav": "/downloads/speech-20261225-003817.wav",
+   "start_sec": 57.72
+  },
+  {
+   "index": 48,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 1,
+   "chip": "§2.1 · the worksheet",
+   "line": "الـ domain. الورقة دي من الدكتور: twenty سؤال، كلهم بيسألوا نفس السؤال — إيه الـ domain؟ والطريقة واحدة في الـ twenty: شوف مين ممنوع، واشيله، والباقي هو الحل.",
+   "audio": "audio/step-048.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 12.64,
+   "screen_katex": "\\text{Dr. Malak’s worksheet}\\quad\\cdot\\quad 20\\text{ questions}\\quad\\cdot\\quad\\text{all domain}",
+   "animation": "The phrase \"natural domain\" lands on an empty board.",
+   "visible_blocks": [
+    "w0"
+   ],
+   "wav": "/downloads/speech-20261225-003825.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 49,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 2,
+   "chip": "no restriction",
+   "line": "أول نوع: مفيش خطر خالص. الـ polynomial زي four x cubed minus x plus two، والـ absolute value، والـ cube root — الـ three دول الـ domain بتاعهم R، كل الـ numbers، من غير أي استثناء.",
+   "audio": "audio/step-049.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 15.88,
+   "screen_katex": "\\begin{array}{ll} f(x)=4x^{3}-x+2 & \\Rightarrow\\;\\mathbb{R}\\\\ f(x)=|2x-1| & \\Rightarrow\\;\\mathbb{R}\\\\ f(x)=\\sqrt[3]{x-8} & \\Rightarrow\\;\\mathbb{R} \\end{array}",
+   "animation": "The three rules land one by one: fraction, even root, log — each with its condition highlighted.",
+   "visible_blocks": [
+    "w1"
+   ],
+   "wav": "/downloads/speech-20261225-003832.wav",
+   "start_sec": 12.64
+  },
+  {
+   "index": 50,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 3,
+   "chip": "denominator ≠ 0",
+   "line": "والـ fraction: الـ denominator ما يساويش zero. five over x plus two، يبقى x مش minus two. لكن one over x squared plus four، الـ denominator ده عمره ما equals zero، فالـ domain كله R.",
+   "audio": "audio/step-050.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 15.28,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\dfrac{5}{x+2} & \\Rightarrow\\;x\\neq-2\\\\[4pt] f(x)=\\dfrac{1}{x^{2}+4} & \\Rightarrow\\;\\mathbb{R} \\end{array}",
+   "animation": "The first example writes itself; the denominator factors and ±2 are marked as forbidden.",
+   "visible_blocks": [
+    "w2"
+   ],
+   "wav": "/downloads/speech-20261225-003839.wav",
+   "start_sec": 28.52
+  },
+  {
+   "index": 51,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 4,
+   "chip": "factored denominator",
+   "line": "ولو الـ denominator فيه x squared: x over x squared minus nine، يبقى x مش three ولا minus three. و x plus one over x squared minus five x plus six، أحلل الـ denominator: x minus two times x minus three، يبقى ممنوع two و three.",
+   "audio": "audio/step-051.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 19.68,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\dfrac{x}{x^{2}-9} & \\Rightarrow\\;x\\neq\\pm 3\\\\[4pt] f(x)=\\dfrac{x+1}{x^{2}-5x+6} & \\Rightarrow\\;x\\neq 2,\\,3 \\end{array}",
+   "animation": "Two hollow dots land at −2 and 2 on the number line, everything else left in.",
+   "visible_blocks": [
+    "w3"
+   ],
+   "wav": "/downloads/speech-20261225-003846.wav",
+   "start_sec": 43.8
+  },
+  {
+   "index": 52,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 5,
+   "chip": "even root",
+   "line": "والـ root الزوجي: اللي جوّه لازم يكون greater than or equal to zero. root of x plus seven، يبقى x greater than or equal to minus seven. و root of ten minus five x، يبقى x less than or equal to two، لأن الـ division على minus five بتقلب الـ sign.",
+   "audio": "audio/step-052.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 19.28,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\sqrt{x+7} & \\Rightarrow\\;x\\ge-7\\\\[2pt] f(x)=\\sqrt{10-5x} & \\Rightarrow\\;x\\le 2 \\end{array}",
+   "animation": "The root example writes itself and the interval [3,∞[ sweeps out from 3.",
+   "visible_blocks": [
+    "w4"
+   ],
+   "wav": "/downloads/speech-20261225-003854.wav",
+   "start_sec": 63.48
+  },
+  {
+   "index": 53,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 6,
+   "chip": "root of a quadratic",
+   "line": "ولو جوّه الـ root فيه x squared: root of x squared minus twenty five، الحل برّه الـ two roots، minus five و positive five. لكن root of nine minus x squared، الحل بينهم، from minus three to three. نفس الفكرة، والـ sign هي اللي بتحدد.",
+   "audio": "audio/step-053.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 19.4,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\sqrt{x^{2}-25} & \\Rightarrow\\;]-\\infty,-5]\\cup[5,\\infty[\\\\[2pt] f(x)=\\sqrt{9-x^{2}} & \\Rightarrow\\;[-3,3] \\end{array}",
+   "animation": "The double-ended inequality appears and the closed segment from −2 to 2 grows on the line.",
+   "visible_blocks": [
+    "w5"
+   ],
+   "wav": "/downloads/speech-20261225-003902.wav",
+   "start_sec": 82.76
+  },
+  {
+   "index": 54,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 7,
+   "chip": "root in the denominator",
+   "line": "وخد بالك من الحالتين دول، لأنهم بييجوا في الامتحان: one over root of x minus four، الـ root في الـ denominator، فشرطها greater than، مش greater than or equal to. و root x over x minus one، فيها الشرطين مع بعض: x greater than or equal to zero، و x مش one.",
+   "audio": "audio/step-054.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 21.96,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\dfrac{1}{\\sqrt{x-4}} & \\Rightarrow\\;x>4\\\\[4pt] f(x)=\\dfrac{\\sqrt{x}}{x-1} & \\Rightarrow\\;x\\ge 0,\\;x\\neq 1 \\end{array}",
+   "animation": "The log example appears and the open end at 1 is marked with a hollow dot.",
+   "visible_blocks": [
+    "w6"
+   ],
+   "wav": "/downloads/speech-20261225-003911.wav",
+   "start_sec": 102.16
+  },
+  {
+   "index": 55,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 8,
+   "chip": "logarithm",
+   "line": "والـ log: اللي جوّه greater than zero، ومش greater than or equal to. ln of two x minus six، يبقى x greater than three. و log of five minus x، يبقى x less than five. و ln of x squared minus one، يبقى برّه minus one و one.",
+   "audio": "audio/step-055.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 21.0,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\ln(2x-6) & \\Rightarrow\\;x>3\\\\[2pt] f(x)=\\log(5-x) & \\Rightarrow\\;x<5\\\\[2pt] f(x)=\\ln(x^{2}-1) & \\Rightarrow\\;]-\\infty,-1[\\cup]1,\\infty[ \\end{array}",
+   "animation": "The compound example factors on screen — the denominator splits into (x−3)(x+2) — and the two forbidden points drop out.",
+   "visible_blocks": [
+    "w7"
+   ],
+   "wav": "/downloads/speech-20261225-003919.wav",
+   "start_sec": 124.12
+  },
+  {
+   "index": 56,
+   "scene": "s08",
+   "scene_title": "§2.1–2.3 · Domain and range, worked",
+   "section": "§2.1–2.3 · Domain and range, worked",
+   "step_in_scene": 9,
+   "chip": "tan · arcsin · two roots · e^(1/x)",
+   "line": "وآخر four في الورقة: tan x ممنوعة عند pi over two plus n pi. و arcsin of x minus one، محتاج اللي جوّه between minus one و one، يبقى x from zero to two. و root of x minus two plus root of six minus x، الاتنين مع بعض، يبقى from two to six. و e to the one over x، يبقى x مش zero.",
+   "audio": "audio/step-056.wav",
+   "scene_audio": "audio/s08.mp3",
+   "duration_sec": 23.48,
+   "screen_katex": "\\begin{array}{ll} f(x)=\\tan x & \\Rightarrow\\;x\\neq\\frac{\\pi}{2}+n\\pi\\\\[2pt] f(x)=\\arcsin(x-1) & \\Rightarrow\\;[0,2]\\\\[2pt] f(x)=\\sqrt{x-2}+\\sqrt{6-x} & \\Rightarrow\\;[2,6]\\\\[2pt] f(x)=e^{1/x} & \\Rightarrow\\;x\\neq 0 \\end{array}",
+   "animation": "The whole board dims to the last line, which pulses once as the range rule is stated.",
+   "visible_blocks": [
+    "w8"
+   ],
+   "wav": "/downloads/speech-20261225-003929.wav",
+   "start_sec": 145.12
+  },
+  {
+   "index": 57,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 1,
+   "chip": "§2.4 · unit circle",
+   "line": "بعد كده الـ trig. التعريف كله جاي من الـ unit circle: الـ cos هو الـ x، والـ sin هو الـ y. خلاص، مش أكتر من كده.",
+   "audio": "audio/step-057.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 9.04,
+   "screen_katex": "\\cos\\theta=x,\\qquad \\sin\\theta=y",
+   "animation": "A unit circle draws, then a radius line, and the two projections are labelled x = cos, y = sin.",
+   "visible_blocks": [
+    "c1"
+   ],
+   "wav": "/downloads/speech-20261225-003935.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 58,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 2,
+   "chip": "radians",
+   "line": "والـ radians: الـ full circle three hundred sixty degrees equals two pi، و half الـ circle one hundred eighty equals pi، والـ quarter ninety equals pi over two. فلو السؤال بالـ radians، متدورش على degrees.",
+   "audio": "audio/step-058.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 15.48,
+   "screen_katex": "360^{\\circ}=2\\pi,\\qquad 180^{\\circ}=\\pi,\\qquad 90^{\\circ}=\\frac{\\pi}{2}",
+   "animation": "The degree-to-radian conversions land in a row, each with its arc marked.",
+   "visible_blocks": [
+    "rad"
+   ],
+   "wav": "/downloads/speech-20261225-003941.wav",
+   "start_sec": 9.04
+  },
+  {
+   "index": 59,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 3,
+   "chip": "the values",
+   "line": "والـ values اللي لازم تكون حافظها: عند zero، sin zero و cos one. عند pi over two، sin one و cos zero. وعند pi، sin zero و cos minus one.",
+   "audio": "audio/step-059.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 12.6,
+   "screen_katex": "\\begin{array}{c|ccc}\\theta & 0 & \\frac{\\pi}{2} & \\pi\\\\ \\hline \\sin\\theta & 0 & 1 & 0\\\\ \\cos\\theta & 1 & 0 & -1\\end{array}",
+   "animation": "The value table fills row by row for 0, π/2 and π.",
+   "visible_blocks": [
+    "tab"
+   ],
+   "wav": "/downloads/speech-20261225-003948.wav",
+   "start_sec": 24.52
+  },
+  {
+   "index": 60,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 4,
+   "chip": "y = sin x",
+   "line": "والـ graph: y equals sin x بيتحرك between one و minus one، بيبدأ من zero، وبيعيد كل two pi. الـ period بتاعها two pi.",
+   "audio": "audio/step-060.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 11.24,
+   "screen_katex": "y=\\sin x",
+   "animation": "The sine curve draws from left to right across two periods, the axis marked at −π, 0, π.",
+   "visible_blocks": [
+    "sinp"
+   ],
+   "wav": "/downloads/speech-20261225-003954.wav",
+   "start_sec": 37.12
+  },
+  {
+   "index": 61,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 5,
+   "chip": "y = cos x",
+   "line": "و y equals cos x نفس الشكل، بس مزحوط: بيبدأ من one عند zero، مش من zero. عشان كده cos هي sin بس مقدّمة بـ pi over two.",
+   "audio": "audio/step-061.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "y=\\cos x",
+   "animation": "The cosine curve draws over it, visibly the same wave shifted back by π/2.",
+   "visible_blocks": [
+    "cosp"
+   ],
+   "wav": "/downloads/speech-20261225-004000.wav",
+   "start_sec": 48.36
+  },
+  {
+   "index": 62,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 6,
+   "chip": "tan = sin/cos",
+   "line": "و tan هي sin over cos. وبما إن الـ cos equals zero عند pi over two، الـ tan بتبقى غير معرّفة هناك، وفيه asymptote.",
+   "audio": "audio/step-062.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 10.24,
+   "screen_katex": "\\tan x=\\frac{\\sin x}{\\cos x}",
+   "animation": "The tangent identity writes itself and the sine curve is divided by the cosine curve to show the blow-up at π/2.",
+   "visible_blocks": [
+    "tan"
+   ],
+   "wav": "/downloads/speech-20261225-004005.wav",
+   "start_sec": 60.6
+  },
+  {
+   "index": 63,
+   "scene": "s09",
+   "scene_title": "§2.4 · Trigonometric functions",
+   "section": "§2.4 · Trigonometric functions",
+   "step_in_scene": 7,
+   "chip": "signs by quadrant",
+   "line": "والـ signs: في الـ first كله positive، في الـ second sin بس، في الـ third tan بس، في الـ fourth cos بس. القاعدة دي بتحل نص أسئلة الـ trig.",
+   "audio": "audio/step-063.wav",
+   "scene_audio": "audio/s09.mp3",
+   "duration_sec": 12.16,
+   "screen_katex": "\\text{I: all }+\\quad \\text{II: sin }+\\quad \\text{III: tan }+\\quad \\text{IV: cos }+",
+   "animation": "The four quadrants light up in turn with their positive ratios.",
+   "visible_blocks": [
+    "astc"
+   ],
+   "wav": "/downloads/speech-20261225-004012.wav",
+   "start_sec": 70.84
+  },
+  {
+   "index": 64,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 1,
+   "chip": "§2.4 · the main identity",
+   "line": "والـ identities. أشهر واحدة في الرياضة كلها: sin squared plus cos squared equals one. ودي جاية من الـ unit circle مباشرة، لأن x squared plus y squared equals one.",
+   "audio": "audio/step-064.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 13.12,
+   "screen_katex": "\\sin^{2}x+\\cos^{2}x=1",
+   "animation": "The Pythagorean identity lands big, with the unit circle behind it showing x² + y² = 1.",
+   "visible_blocks": [
+    "i1"
+   ],
+   "wav": "/downloads/speech-20261225-004025.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 65,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 2,
+   "chip": "÷ cos²",
+   "line": "ولو قسمت على cos squared، تطلع التانية: one plus tan squared equals sec squared.",
+   "audio": "audio/step-065.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 7.64,
+   "screen_katex": "1+\\tan^{2}x=\\sec^{2}x",
+   "animation": "Both sides are divided by cos², and the sec² identity assembles term by term.",
+   "visible_blocks": [
+    "i1",
+    "i2"
+   ],
+   "wav": "/downloads/speech-20261225-004031.wav",
+   "start_sec": 13.12
+  },
+  {
+   "index": 66,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 3,
+   "chip": "÷ sin²",
+   "line": "ولو قسمت على sin squared، تطلع التالتة: one plus cot squared equals csc squared. three من واحدة، وده اللي بيخليك مش محتاج تحفظ.",
+   "audio": "audio/step-066.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 10.88,
+   "screen_katex": "1+\\cot^{2}x=\\csc^{2}x",
+   "animation": "Both sides are divided by sin², and the csc² identity assembles.",
+   "visible_blocks": [
+    "i1",
+    "i2",
+    "i3"
+   ],
+   "wav": "/downloads/speech-20261225-004037.wav",
+   "start_sec": 20.76
+  },
+  {
+   "index": 67,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 4,
+   "chip": "sin(a ± b)",
+   "line": "وبعدها الـ addition formulas: sin of a plus or minus b equals sin a cos b، plus or minus cos a sin b. لاحظ الترتيب: sin الأول، وبعدين cos.",
+   "audio": "audio/step-067.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 14.84,
+   "screen_katex": "\\sin(a\\pm b)=\\sin a\\cos b\\pm\\cos a\\sin b",
+   "animation": "The sine addition formula writes itself; the ± signs pulse as they are read.",
+   "visible_blocks": [
+    "i4"
+   ],
+   "wav": "/downloads/speech-20261225-004043.wav",
+   "start_sec": 31.64
+  },
+  {
+   "index": 68,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 5,
+   "chip": "cos(a ± b)",
+   "line": "و cos of a plus or minus b: cos a cos b، minus or plus sin a sin b. خد بالك من الـ sign المعكوسة: لو جوّه positive، برّه negative.",
+   "audio": "audio/step-068.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 12.56,
+   "screen_katex": "\\cos(a\\pm b)=\\cos a\\cos b\\mp\\sin a\\sin b",
+   "animation": "The cosine formula lands with its signs visibly reversed (the ∓ flips into place).",
+   "visible_blocks": [
+    "i4",
+    "i5"
+   ],
+   "wav": "/downloads/speech-20261225-004049.wav",
+   "start_sec": 46.48
+  },
+  {
+   "index": 69,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 6,
+   "chip": "double angle",
+   "line": "ولو a equals b، تطلع الـ double angle formulas: sin two a equals two sin a cos a، و cos two a equals cos squared minus sin squared. والقوانين دي بتتحل بيها مسائل الـ integration بعدين.",
+   "audio": "audio/step-069.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 16.16,
+   "screen_katex": "\\sin 2a=2\\sin a\\cos a,\\qquad \\cos 2a=\\cos^{2}a-\\sin^{2}a",
+   "animation": "Setting a = b, the double-angle pair drops out of the two formulas above.",
+   "visible_blocks": [
+    "i6"
+   ],
+   "wav": "/downloads/speech-20261225-004056.wav",
+   "start_sec": 59.04
+  },
+  {
+   "index": 70,
+   "scene": "s10",
+   "scene_title": "§2.4 · Trigonometric identities",
+   "section": "§2.4 · Trigonometric identities",
+   "step_in_scene": 7,
+   "chip": "product to sum",
+   "line": "وآخر مجموعة، وهي اللي بتحوّل product to sum: two sin a cos b equals sin of a plus b، plus sin of a minus b. ودي بتستخدم في الـ integration، فاعرفها.",
+   "audio": "audio/step-070.wav",
+   "scene_audio": "audio/s10.mp3",
+   "duration_sec": 15.0,
+   "screen_katex": "2\\sin a\\cos b=\\sin(a+b)+\\sin(a-b)",
+   "animation": "The product-to-sum identity lands, with the product on the left visibly unfolding into two sines.",
+   "visible_blocks": [
+    "i7"
+   ],
+   "wav": "/downloads/speech-20261225-004103.wav",
+   "start_sec": 75.2
+  },
+  {
+   "index": 71,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 1,
+   "chip": "§2.4 · restricting",
+   "line": "الـ sin مش injective على كل الـ domain، عشان كده ملهاش inverse. الـ solution: نقصّ الـ domain لحد ما تبقى injective، ونختار from minus pi over two to pi over two.",
+   "audio": "audio/step-071.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 11.84,
+   "screen_katex": "\\sin\\text{ is not injective}\\;\\Longrightarrow\\;\\text{restrict to }\\left[-\\frac{\\pi}{2},\\frac{\\pi}{2}\\right]",
+   "animation": "The sine wave draws across all x, then two vertical cuts appear at ±π/2 and everything outside them greys out.",
+   "visible_blocks": [
+    "r0"
+   ],
+   "wav": "/downloads/speech-20261225-004109.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 72,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 2,
+   "chip": "sin⁻¹",
+   "line": "وبكده نعرّف الـ inverse sine: y equals sin inverse of x، لو وفقط لو، sin y equals x، بشرط y محصور between minus pi over two و pi over two. والـ domain بتاعها from minus one to one.",
+   "audio": "audio/step-072.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 16.64,
+   "screen_katex": "y=\\sin^{-1}x\\iff \\sin y=x,\\quad -\\frac{\\pi}{2}\\le y\\le\\frac{\\pi}{2}",
+   "animation": "The inverse sine definition lands, and the surviving arc is reflected across y = x.",
+   "visible_blocks": [
+    "s1"
+   ],
+   "wav": "/downloads/speech-20261225-004116.wav",
+   "start_sec": 11.84
+  },
+  {
+   "index": 73,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 3,
+   "chip": "cos⁻¹",
+   "line": "ونفس الحكاية مع الـ cos، بس بنقصّ from zero to pi، لأن عندها بتنزل من one لـ minus one في الـ interval دي. الـ domain برضه from minus one to one.",
+   "audio": "audio/step-073.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 12.24,
+   "screen_katex": "y=\\cos^{-1}x\\iff \\cos y=x,\\quad 0\\le y\\le\\pi",
+   "animation": "The cosine wave is cut at 0 and π, and its inverse definition lands.",
+   "visible_blocks": [
+    "s1",
+    "s2"
+   ],
+   "wav": "/downloads/speech-20261225-004122.wav",
+   "start_sec": 28.48
+  },
+  {
+   "index": 74,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 4,
+   "chip": "tan⁻¹",
+   "line": "والـ tan: بنقصّ from minus pi over two to pi over two، بس open، مش closed. والـ domain بتاعها كل الـ numbers، لأن الـ tan بتاخد أي value.",
+   "audio": "audio/step-074.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 10.96,
+   "screen_katex": "y=\\tan^{-1}x\\iff \\tan y=x,\\quad -\\frac{\\pi}{2}<y<\\frac{\\pi}{2}",
+   "animation": "The tangent is cut at ±π/2 with open ends marked, and its inverse definition lands.",
+   "visible_blocks": [
+    "s3"
+   ],
+   "wav": "/downloads/speech-20261225-004128.wav",
+   "start_sec": 40.72
+  },
+  {
+   "index": 75,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 5,
+   "chip": "why open",
+   "line": "وليه open عند tan؟ لأن الـ tan نفسها غير معرّفة عند pi over two و minus pi over two، فيه asymptote. فمينفعش أقفل على point الـ function مش موجودة فيها.",
+   "audio": "audio/step-075.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 11.36,
+   "screen_katex": "y=\\tan^{-1}x\\iff \\tan y=x,\\quad -\\frac{\\pi}{2}<y<\\frac{\\pi}{2}",
+   "animation": "The two open endpoints pulse as the reason is given — the asymptotes are drawn in red.",
+   "visible_blocks": [
+    "s3"
+   ],
+   "wav": "/downloads/speech-20261225-004134.wav",
+   "start_sec": 51.68
+  },
+  {
+   "index": 76,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 6,
+   "chip": "the domains",
+   "line": "والـ domains: sin inverse و cos inverse from minus one to one، و tan inverse كل الـ numbers. دي أكتر حاجة بتتسأل عليها في الامتحان.",
+   "audio": "audio/step-076.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 9.6,
+   "screen_katex": "D(\\sin^{-1})=[-1,1],\\quad D(\\cos^{-1})=[-1,1],\\quad D(\\tan^{-1})=\\mathbb{R}",
+   "animation": "The three domains land in a row, the two closed intervals and the whole real line.",
+   "visible_blocks": [
+    "dom"
+   ],
+   "wav": "/downloads/speech-20261225-004140.wav",
+   "start_sec": 63.04
+  },
+  {
+   "index": 77,
+   "scene": "s11",
+   "scene_title": "§2.4 · Inverse trigonometric functions",
+   "section": "§2.4 · Inverse trigonometric functions",
+   "step_in_scene": 7,
+   "chip": "graphs",
+   "line": "وآخر حاجة: الـ graph. الـ graph بتاع الـ inverse هو صورة الـ graph بتاع الـ function الأصلية في المراية على الـ line y equals x. نفس قاعدة الـ inverse اللي خدناها قبل كده.",
+   "audio": "audio/step-077.wav",
+   "scene_audio": "audio/s11.mp3",
+   "duration_sec": 11.8,
+   "screen_katex": "\\text{graph of } f^{-1} \\text{ is the mirror of } f \\text{ about } y=x",
+   "animation": "A curve and its reflection draw together with the line y = x between them.",
+   "visible_blocks": [
+    "sym"
+   ],
+   "wav": "/downloads/speech-20261225-004146.wav",
+   "start_sec": 72.64
+  },
+  {
+   "index": 78,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 1,
+   "chip": "§2.5 · aˣ",
+   "line": "بعد كده الـ exponential: f of x equals a to the x، بشرط a greater than zero و a مش equals one. لو a one، تبقى الـ function ثابتة ومش exponential.",
+   "audio": "audio/step-078.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 14.4,
+   "screen_katex": "f(x)=a^{x},\\qquad a>0,\\;a\\neq 1",
+   "animation": "The exponential form aˣ writes itself, with the two conditions highlighted.",
+   "visible_blocks": [
+    "e0"
+   ],
+   "wav": "/downloads/speech-20261225-004152.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 79,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 2,
+   "chip": "exponent rules",
+   "line": "وقواعد الـ exponents هي هي من Chapter One: plus في الـ product، product في exponent فوق exponent، و minus في الـ division. مش هتعيدها، هي نفسها.",
+   "audio": "audio/step-079.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 9.76,
+   "screen_katex": "a^{p}a^{q}=a^{p+q},\\quad (a^{p})^{q}=a^{pq},\\quad \\frac{a^{p}}{a^{q}}=a^{p-q}",
+   "animation": "The three exponent rules land in a row.",
+   "visible_blocks": [
+    "er"
+   ],
+   "wav": "/downloads/speech-20261225-004158.wav",
+   "start_sec": 14.4
+  },
+  {
+   "index": 80,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 3,
+   "chip": "definition",
+   "line": "والـ logarithm هو الـ inverse بالظبط: log base b of x equals y، لو وفقط لو، b to the y equals x. يعني الـ log بيسأل: بأي exponent أرفع الـ b علشان أوصل لـ x؟",
+   "audio": "audio/step-080.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 15.0,
+   "screen_katex": "\\log_{b}x=y\\iff b^{y}=x",
+   "animation": "The logarithm definition flips the equation: the base and the exponent swap sides as the log form appears.",
+   "visible_blocks": [
+    "ld"
+   ],
+   "wav": "/downloads/speech-20261225-004207.wav",
+   "start_sec": 24.16
+  },
+  {
+   "index": 81,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 4,
+   "chip": "log₁₀ 1000",
+   "line": "مثال: عايز أحل ten to the y equals one thousand. الـ log base ten of one thousand equals three، لأن ten to the three equals one thousand. الـ number three ده هو الـ logarithm.",
+   "audio": "audio/step-081.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 13.36,
+   "screen_katex": "\\log_{10}1000=3\\iff 10^{3}=1000",
+   "animation": "The concrete example builds: 10³ = 1000 becomes log₁₀1000 = 3.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "wav": "/downloads/speech-20261225-004214.wav",
+   "start_sec": 39.16
+  },
+  {
+   "index": 82,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 5,
+   "chip": "log and ln",
+   "line": "والـ log العادي، من غير base، معناه base ten. والـ ln معناه base e، والـ e تقريباً two point seven one eight. e number زي pi، مش حرف.",
+   "audio": "audio/step-082.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 13.2,
+   "screen_katex": "\\log x=\\log_{10}x,\\qquad \\ln x=\\log_{e}x,\\quad e\\approx 2.718",
+   "animation": "log and ln land, with e ≈ 2.718 called out.",
+   "visible_blocks": [
+    "cl"
+   ],
+   "wav": "/downloads/speech-20261225-004219.wav",
+   "start_sec": 52.52
+  },
+  {
+   "index": 83,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 6,
+   "chip": "the graph",
+   "line": "والـ graph: y equals log base two of x هو انعكاس y equals two to the x حول الـ line y equals x. الأزرق الـ log، والأحمر الـ exponential، وكل واحد مراية للتاني.",
+   "audio": "audio/step-083.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 14.24,
+   "screen_katex": "y=\\log_{2}x\\quad\\text{and}\\quad y=2^{x}",
+   "animation": "The exponential curve draws, then its reflection draws in a second colour, with y = x between them.",
+   "visible_blocks": [
+    "lgp"
+   ],
+   "wav": "/downloads/speech-20261225-004226.wav",
+   "start_sec": 65.72
+  },
+  {
+   "index": 84,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 7,
+   "chip": "domains",
+   "line": "ولاحظ: الـ log مش معرّف عند zero ولا عند الـ negative، الـ domain من zero لـ infinity مفتوح. والـ exponential دايماً positive، فمش بتوصل لـ zero.",
+   "audio": "audio/step-084.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 11.8,
+   "screen_katex": "y=\\log_{2}x:\\;D=\\,]0,\\infty[",
+   "animation": "The domain of the log is marked open at 0 on the x-axis, and the exponential is shown never reaching 0.",
+   "visible_blocks": [
+    "lgp"
+   ],
+   "wav": "/downloads/speech-20261225-004232.wav",
+   "start_sec": 79.96
+  },
+  {
+   "index": 85,
+   "scene": "s12",
+   "scene_title": "§2.5 · Exponential and logarithmic functions",
+   "section": "§2.5 · Exponential and logarithmic functions",
+   "step_in_scene": 8,
+   "chip": "they undo each other",
+   "line": "وخلاصة: الـ exponential والـ log بيلغوا بعض. a to the log base a of x equals x، و log base a of a to the x equals x. وده اللي بيحل equations كتير.",
+   "audio": "audio/step-085.wav",
+   "scene_audio": "audio/s12.mp3",
+   "duration_sec": 12.8,
+   "screen_katex": "a^{\\log_{a}x}=x,\\qquad \\log_{a}a^{x}=x",
+   "animation": "The two cancellation identities land, each with its arrow looping back on itself.",
+   "visible_blocks": [
+    "lgp"
+   ],
+   "wav": "/downloads/speech-20261225-004238.wav",
+   "start_sec": 91.76
+  },
+  {
+   "index": 86,
+   "scene": "s13",
+   "scene_title": "§2.6 · Even and odd functions",
+   "section": "§2.6 · Even and odd functions",
+   "step_in_scene": 1,
+   "chip": "§2.6 · symmetric domain",
+   "line": "الـ even والـ odd. بس قبلها شرط: الـ domain لازم يكون متماثل حول zero. يعني لو فيه five، لازم فيه minus five. لو مش متماثل، مفيش كلام.",
+   "audio": "audio/step-086.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 11.88,
+   "screen_katex": "A \\text{ symmetric about the origin: } x\\in A\\Rightarrow -x\\in A",
+   "animation": "A number line shows the symmetric set with −x mirrored to x for every point.",
+   "visible_blocks": [
+    "sd"
+   ],
+   "wav": "/downloads/speech-20261225-004244.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 87,
+   "scene": "s13",
+   "scene_title": "§2.6 · Even and odd functions",
+   "section": "§2.6 · Even and odd functions",
+   "step_in_scene": 2,
+   "chip": "even",
+   "line": "الـ function even لو f of minus x equals f of x. يعني الـ minus مش بيأثر عليها. وأشهر مثال: x squared، لأن minus two squared زي two squared.",
+   "audio": "audio/step-087.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 13.76,
+   "screen_katex": "f(-x)=f(x)\\;\\Longrightarrow\\;\\text{even}",
+   "animation": "The even condition lands, and a curve is mirrored across the y-axis to show the match.",
+   "visible_blocks": [
+    "ev"
+   ],
+   "wav": "/downloads/speech-20261225-004250.wav",
+   "start_sec": 11.88
+  },
+  {
+   "index": 88,
+   "scene": "s13",
+   "scene_title": "§2.6 · Even and odd functions",
+   "section": "§2.6 · Even and odd functions",
+   "step_in_scene": 3,
+   "chip": "odd",
+   "line": "والـ function odd لو f of minus x equals minus f of x. يعني الـ minus بيقلب الـ sign كلها. زي x cubed، لأن minus one cubed equals minus one.",
+   "audio": "audio/step-088.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 14.56,
+   "screen_katex": "f(-x)=-f(x)\\;\\Longrightarrow\\;\\text{odd}",
+   "animation": "The odd condition lands, and a curve is rotated about the origin, each point going to its opposite.",
+   "visible_blocks": [
+    "ev",
+    "od"
+   ],
+   "wav": "/downloads/speech-20261225-004256.wav",
+   "start_sec": 25.64
+  },
+  {
+   "index": 89,
+   "scene": "s13",
+   "scene_title": "§2.6 · Even and odd functions",
+   "section": "§2.6 · Even and odd functions",
+   "step_in_scene": 4,
+   "chip": "neither",
+   "line": "وفيه functions لا even ولا odd. مثال: x to the fourth plus x. جرّب minus x: بتطلع x to the fourth minus x، مش نفس الـ function ومش negative نفسها. يبقى neither.",
+   "audio": "audio/step-089.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 13.76,
+   "screen_katex": "x^{3}\\text{ odd},\\qquad x^{2}\\text{ even},\\qquad x^{4}+x\\text{ neither}",
+   "animation": "Three examples land in a row; the third is tested on screen, −x substituted, and neither match holds.",
+   "visible_blocks": [
+    "ex"
+   ],
+   "wav": "/downloads/speech-20261225-004303.wav",
+   "start_sec": 40.2
+  },
+  {
+   "index": 90,
+   "scene": "s13",
+   "scene_title": "§2.6 · Even and odd functions",
+   "section": "§2.6 · Even and odd functions",
+   "step_in_scene": 5,
+   "chip": "odd graph",
+   "line": "والـ graph بيوريك الفرق: الـ odd زي x cubed متماثلة حول الـ origin، كل point (x, y) ليها (minus x، minus y).",
+   "audio": "audio/step-090.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 10.32,
+   "screen_katex": "y=x^{3}",
+   "animation": "The cubic draws through the origin, and a point plus its opposite are marked to show the 180° symmetry.",
+   "visible_blocks": [
+    "pl"
+   ],
+   "wav": "/downloads/speech-20261225-004309.wav",
+   "start_sec": 53.96
+  },
+  {
+   "index": 91,
+   "scene": "s13",
+   "scene_title": "§2.6 · Even and odd functions",
+   "section": "§2.6 · Even and odd functions",
+   "step_in_scene": 6,
+   "chip": "the symmetry",
+   "line": "والـ even متماثلة حول محور y: النص اليمين هو نفسه النص الشمال. والقاعدة دي بتوفر عليك نص الـ graph في المسائل.",
+   "audio": "audio/step-091.wav",
+   "scene_audio": "audio/s13.mp3",
+   "duration_sec": 9.96,
+   "screen_katex": "\\text{even: symmetric about } y\\text{-axis}\\quad\\text{odd: symmetric about the origin}",
+   "animation": "Both symmetries are shown side by side, y-axis for even and origin for odd.",
+   "visible_blocks": [
+    "sym"
+   ],
+   "wav": "/downloads/speech-20261225-004315.wav",
+   "start_sec": 64.28
+  },
+  {
+   "index": 92,
+   "scene": "s14",
+   "scene_title": "§2.7 · Monotonicity",
+   "section": "§2.7 · Monotonicity",
+   "step_in_scene": 1,
+   "chip": "§2.7 · increasing",
+   "line": "والتزايد والتناقص. لو الـ graph بيطلع وانت ماشي من الشمال لليمين، الـ function increasing. ولو بينزل، decreasing.",
+   "audio": "audio/step-092.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 8.24,
+   "screen_katex": "x_{1}<x_{2}\\;\\Longrightarrow\\;f(x_{1})<f(x_{2})",
+   "animation": "A rising curve draws with an arrow along it pointing up and to the right.",
+   "visible_blocks": [
+    "inc"
+   ],
+   "wav": "/downloads/speech-20261225-004321.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 93,
+   "scene": "s14",
+   "scene_title": "§2.7 · Monotonicity",
+   "section": "§2.7 · Monotonicity",
+   "step_in_scene": 2,
+   "chip": "the definition",
+   "line": "والتعريف الرسمي: لو أي x one less than x two، لازم f of x one less than f of x two. واحدة بواحدة، من غير استثناء، على الـ interval كلها.",
+   "audio": "audio/step-093.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 13.8,
+   "screen_katex": "x_{1}<x_{2}\\;\\Longrightarrow\\;f(x_{1})<f(x_{2})",
+   "animation": "The formal definition lands with x₁ < x₂ and the two function values compared.",
+   "visible_blocks": [
+    "inc"
+   ],
+   "wav": "/downloads/speech-20261225-004327.wav",
+   "start_sec": 8.24
+  },
+  {
+   "index": 94,
+   "scene": "s14",
+   "scene_title": "§2.7 · Monotonicity",
+   "section": "§2.7 · Monotonicity",
+   "step_in_scene": 3,
+   "chip": "decreasing",
+   "line": "والعكس للـ decreasing: لو x one less than، يبقى f of x one greater than. زي f of x equals minus x، كل ما x يزيد، الـ output يقل.",
+   "audio": "audio/step-094.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 11.64,
+   "screen_katex": "x_{1}<x_{2}\\;\\Longrightarrow\\;f(x_{1})>f(x_{2})",
+   "animation": "The decreasing case appears with its arrow reversed.",
+   "visible_blocks": [
+    "inc",
+    "dec"
+   ],
+   "wav": "/downloads/speech-20261225-004332.wav",
+   "start_sec": 22.04
+  },
+  {
+   "index": 95,
+   "scene": "s14",
+   "scene_title": "§2.7 · Monotonicity",
+   "section": "§2.7 · Monotonicity",
+   "step_in_scene": 4,
+   "chip": "x² by interval",
+   "line": "ومثال مهم: x squared. مش increasing على كل الـ numbers. هي decreasing على الـ interval from minus infinity to zero، و increasing from zero to infinity.",
+   "audio": "audio/step-095.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 11.36,
+   "screen_katex": "x^{2}:\\;\\text{decreasing on }]-\\infty,0],\\;\\text{increasing on }[0,\\infty[",
+   "animation": "The parabola draws, its left branch in red (falling) and its right branch in green (rising), the vertex marked.",
+   "visible_blocks": [
+    "sq"
+   ],
+   "wav": "/downloads/speech-20261225-004338.wav",
+   "start_sec": 33.68
+  },
+  {
+   "index": 96,
+   "scene": "s14",
+   "scene_title": "§2.7 · Monotonicity",
+   "section": "§2.7 · Monotonicity",
+   "step_in_scene": 5,
+   "chip": "x⁴+2",
+   "line": "ونفس الحكاية لـ x to the fourth plus two: نفس الشكل، بس مرفوعة لفوق two. الـ vertex عند (zero، two)، وبرضه decreasing شمال و increasing يمين.",
+   "audio": "audio/step-096.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 11.52,
+   "screen_katex": "f(x)=x\\text{ increasing},\\qquad f(x)=-x\\text{ decreasing}",
+   "animation": "x⁴+2 draws on the same pattern, lifted by 2, its vertex at (0,2).",
+   "visible_blocks": [
+    "p4",
+    "ex"
+   ],
+   "wav": "/downloads/speech-20261225-004344.wav",
+   "start_sec": 45.04
+  },
+  {
+   "index": 97,
+   "scene": "s14",
+   "scene_title": "§2.7 · Monotonicity",
+   "section": "§2.7 · Monotonicity",
+   "step_in_scene": 6,
+   "chip": "on an interval",
+   "line": "وخد بالك من الصياغة: التزايد بيتقال على interval، مش على الـ function كلها. اللي يقولك increasing على R من غير ما يشوف الـ interval، غالباً غلط.",
+   "audio": "audio/step-097.wav",
+   "scene_audio": "audio/s14.mp3",
+   "duration_sec": 10.8,
+   "screen_katex": "\\text{monotonic on an interval, not on } \\mathbb{R} \\text{ in general}",
+   "animation": "The interval warning lands, with \"on R\" struck through.",
+   "visible_blocks": [
+    "note"
+   ],
+   "wav": "/downloads/speech-20261225-004350.wav",
+   "start_sec": 56.56
+  },
+  {
+   "index": 98,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 1,
+   "chip": "§2.8 · f+g",
+   "line": "آخر جزء: العمليات على الـ functions. بنعمل plus و minus و times و division زي الـ numbers، بس الـ domain هو الـ intersection: الـ numbers اللي مسموحة في الاتنين مع بعض.",
+   "audio": "audio/step-098.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 12.76,
+   "screen_katex": "(f+g)(x)=f(x)+g(x),\\quad D=D(f)\\cap D(g)",
+   "animation": "Two curves are drawn on separate axes and then brought onto one, added point by point.",
+   "visible_blocks": [
+    "op"
+   ],
+   "wav": "/downloads/speech-20261225-004356.wav",
+   "start_sec": 0.0
+  },
+  {
+   "index": 99,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 2,
+   "chip": "f/g",
+   "line": "وفي الـ division فيه شرط زيادة: g of x مش equals zero. عشان كده الـ domain بتاع f over g هو الـ intersection، minus الـ numbers اللي بتخلي الـ denominator zero.",
+   "audio": "audio/step-099.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 13.28,
+   "screen_katex": "\\left(\\frac{f}{g}\\right)(x)=\\frac{f(x)}{g(x)},\\quad g(x)\\neq 0",
+   "animation": "The quotient rule lands with the denominator condition highlighted.",
+   "visible_blocks": [
+    "dv"
+   ],
+   "wav": "/downloads/speech-20261225-004403.wav",
+   "start_sec": 12.76
+  },
+  {
+   "index": 100,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 3,
+   "chip": "composition",
+   "line": "والـ composition حاجة تانية خالص: f circle g معناها f of g of x. بتدخل g الأول، وخد الـ output وحطه في f. من جوّه لبرّه.",
+   "audio": "audio/step-100.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 11.0,
+   "screen_katex": "(f\\circ g)(x)=f(g(x))",
+   "animation": "The composition lands: g runs first, its output feeding into f, with the arrows chained.",
+   "visible_blocks": [
+    "cp"
+   ],
+   "wav": "/downloads/speech-20261225-004409.wav",
+   "start_sec": 26.04
+  },
+  {
+   "index": 101,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 4,
+   "chip": "D(f∘g)",
+   "line": "والـ domain بتاع f circle g: كل x في domain g، بشرط إن g of x نفسها تقع في domain f. الشرطين مع بعض، مش واحد.",
+   "audio": "audio/step-101.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 9.0,
+   "screen_katex": "D_{f\\circ g}=\\{x\\in D_{g}:\\;g(x)\\in D_{f}\\}",
+   "animation": "The domain condition for f∘g writes itself, with the two conditions shown as an intersection.",
+   "visible_blocks": [
+    "cp",
+    "cd"
+   ],
+   "wav": "/downloads/speech-20261225-004415.wav",
+   "start_sec": 37.04
+  },
+  {
+   "index": 102,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 5,
+   "chip": "D(g∘f)",
+   "line": "ونفس الحكاية في الاتجاه التاني: g circle f، الـ domain كل x في domain f بشرط f of x في domain g. الترتيب بيفرق.",
+   "audio": "audio/step-102.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 11.56,
+   "screen_katex": "D_{g\\circ f}=\\{x\\in D_{f}:\\;f(x)\\in D_{g}\\}",
+   "animation": "The reverse composition lands, and the two domain conditions are visibly swapped.",
+   "visible_blocks": [
+    "cp",
+    "cd2"
+   ],
+   "wav": "/downloads/speech-20261225-004421.wav",
+   "start_sec": 46.04
+  },
+  {
+   "index": 103,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 6,
+   "chip": "the example",
+   "line": "مثال: f of x equals root of x minus one، و g of x equals two x squared plus three. خلينا نجيب f circle g الأول.",
+   "audio": "audio/step-103.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 11.84,
+   "screen_katex": "f(x)=\\sqrt{x-1},\\qquad g(x)=2x^{2}+3",
+   "animation": "The two example functions write themselves.",
+   "visible_blocks": [
+    "ex1"
+   ],
+   "wav": "/downloads/speech-20261225-004427.wav",
+   "start_sec": 57.6
+  },
+  {
+   "index": 104,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 7,
+   "chip": "f∘g",
+   "line": "f circle g: أحط g جوّه f، يبقى root of two x squared plus three minus one، يعني root of two x squared plus two. واللي جوّه الـ root دايماً positive، فالـ domain كل الـ numbers.",
+   "audio": "audio/step-104.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 16.48,
+   "screen_katex": "(f\\circ g)(x)=\\sqrt{2x^{2}+2},\\quad D=\\mathbb{R}",
+   "animation": "f∘g is assembled on screen: g is substituted inside f, the root simplifies, and the domain R lands.",
+   "visible_blocks": [
+    "ex2"
+   ],
+   "wav": "/downloads/speech-20261225-004434.wav",
+   "start_sec": 69.44
+  },
+  {
+   "index": 105,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 8,
+   "chip": "g∘f",
+   "line": "وفي الاتجاه التاني: g circle f. أحط f جوّه g، يبقى two في root of x minus one، الكل squared، plus three، يعني two x plus one. والـ domain from one to infinity، لأن f نفسها كده.",
+   "audio": "audio/step-105.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 17.08,
+   "screen_katex": "(g\\circ f)(x)=2x+1,\\quad D=[1,\\infty[",
+   "animation": "g∘f is assembled the other way, and the domain [1,∞[ lands.",
+   "visible_blocks": [
+    "ex3"
+   ],
+   "wav": "/downloads/speech-20261225-004441.wav",
+   "start_sec": 85.92
+  },
+  {
+   "index": 106,
+   "scene": "s15",
+   "scene_title": "§2.8–2.9 · Operations and composition",
+   "section": "§2.8–2.9 · Operations and composition",
+   "step_in_scene": 9,
+   "chip": "order matters",
+   "line": "وآخر نقطة، وهي اللي بتتسأل: f circle g مش زي g circle f. جرّب عند one: الاتنين بيدّوك numbers مختلفة. الترتيب مهم، والامتحان بيلعب على دي.",
+   "audio": "audio/step-106.wav",
+   "scene_audio": "audio/s15.mp3",
+   "duration_sec": 12.84,
+   "screen_katex": "f\\circ g\\neq g\\circ f",
+   "animation": "Both results sit side by side, and the inequality sign flips between them as the point is made.",
+   "visible_blocks": [
+    "ne"
+   ],
+   "wav": "/downloads/speech-20261225-004447.wav",
+   "start_sec": 103.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s01",
+   "title": "§2.1 · Functions and function notation",
+   "title_ar": "إيه هي الدالة",
+   "audio": "audio/s01.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s02",
+   "title": "§2.1–2.2 · The plane and the graph",
+   "title_ar": "المستوى والرسم",
+   "audio": "audio/s02.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s03",
+   "title": "§2.2 · Shifts and reflections",
+   "title_ar": "الإزاحة والانعكاس",
+   "audio": "audio/s03.mp3",
+   "steps": 6
+  },
+  {
+   "id": "s04",
+   "title": "§2.2 · Power functions",
+   "title_ar": "دوال القوى",
+   "audio": "audio/s04.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s05",
+   "title": "§2.3 · Injective functions",
+   "title_ar": "الدالة الواحد لواحد",
+   "audio": "audio/s05.mp3",
+   "steps": 6
+  },
+  {
+   "id": "s06",
+   "title": "§2.3 · The inverse function",
+   "title_ar": "الدالة العكسية",
+   "audio": "audio/s06.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s07",
+   "title": "§2.3 · Finding the range",
+   "title_ar": "إيجاد المدى",
+   "audio": "audio/s07.mp3",
+   "steps": 6
+  },
+  {
+   "id": "s08",
+   "title": "§2.1–2.3 · Domain and range, worked",
+   "title_ar": "الـ domain والـ range بالتفصيل",
+   "audio": "audio/s08.mp3",
+   "steps": 9
+  },
+  {
+   "id": "s09",
+   "title": "§2.4 · Trigonometric functions",
+   "title_ar": "الدوال المثلثية",
+   "audio": "audio/s09.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s10",
+   "title": "§2.4 · Trigonometric identities",
+   "title_ar": "متطابقات المثلثات",
+   "audio": "audio/s10.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s11",
+   "title": "§2.4 · Inverse trigonometric functions",
+   "title_ar": "الدوال المثلثية العكسية",
+   "audio": "audio/s11.mp3",
+   "steps": 7
+  },
+  {
+   "id": "s12",
+   "title": "§2.5 · Exponential and logarithmic functions",
+   "title_ar": "الدوال الأسية واللوغاريتمية",
+   "audio": "audio/s12.mp3",
+   "steps": 8
+  },
+  {
+   "id": "s13",
+   "title": "§2.6 · Even and odd functions",
+   "title_ar": "الدوال الزوجية والفردية",
+   "audio": "audio/s13.mp3",
+   "steps": 6
+  },
+  {
+   "id": "s14",
+   "title": "§2.7 · Monotonicity",
+   "title_ar": "التزايد والتناقص",
+   "audio": "audio/s14.mp3",
+   "steps": 6
+  },
+  {
+   "id": "s15",
+   "title": "§2.8–2.9 · Operations and composition",
+   "title_ar": "عمليات وتركيب الدوال",
+   "audio": "audio/s15.mp3",
+   "steps": 9
+  }
+ ],
+ "step_count": 106,
+ "word_count": 2927,
+ "estimated_runtime_sec": 1394,
+ "total_runtime_sec": 1421.12,
+ "scenes_out": [
+  {
+   "scene": "s01",
+   "steps": 7,
+   "audio": "audio/s01.mp3",
+   "duration_sec": 101.32
+  },
+  {
+   "scene": "s02",
+   "steps": 7,
+   "audio": "audio/s02.mp3",
+   "duration_sec": 84.6
+  },
+  {
+   "scene": "s03",
+   "steps": 6,
+   "audio": "audio/s03.mp3",
+   "duration_sec": 76.56
+  },
+  {
+   "scene": "s04",
+   "steps": 7,
+   "audio": "audio/s04.mp3",
+   "duration_sec": 92.28
+  },
+  {
+   "scene": "s05",
+   "steps": 6,
+   "audio": "audio/s05.mp3",
+   "duration_sec": 72.6
+  },
+  {
+   "scene": "s06",
+   "steps": 8,
+   "audio": "audio/s06.mp3",
+   "duration_sec": 98.16
+  },
+  {
+   "scene": "s07",
+   "steps": 6,
+   "audio": "audio/s07.mp3",
+   "duration_sec": 78.28
+  },
+  {
+   "scene": "s08",
+   "steps": 9,
+   "audio": "audio/s08.mp3",
+   "duration_sec": 182.08
+  },
+  {
+   "scene": "s09",
+   "steps": 7,
+   "audio": "audio/s09.mp3",
+   "duration_sec": 88.64
+  },
+  {
+   "scene": "s10",
+   "steps": 7,
+   "audio": "audio/s10.mp3",
+   "duration_sec": 88.72
+  },
+  {
+   "scene": "s11",
+   "steps": 7,
+   "audio": "audio/s11.mp3",
+   "duration_sec": 87.8
+  },
+  {
+   "scene": "s12",
+   "steps": 8,
+   "audio": "audio/s12.mp3",
+   "duration_sec": 109.24
+  },
+  {
+   "scene": "s13",
+   "steps": 6,
+   "audio": "audio/s13.mp3",
+   "duration_sec": 74.44
+  },
+  {
+   "scene": "s14",
+   "steps": 6,
+   "audio": "audio/s14.mp3",
+   "duration_sec": 68.0
+  },
+  {
+   "scene": "s15",
+   "steps": 9,
+   "audio": "audio/s15.mp3",
+   "duration_sec": 118.4
+  }
+ ]
+}
